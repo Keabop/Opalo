@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img alt="Versión" src="https://img.shields.io/github/v/release/Keabop/VelvetDesktop?style=flat-square&label=versi%C3%B3n&color=C4553A"></a>
+  <a href="../../releases/latest"><img alt="Versión" src="https://img.shields.io/github/v/release/Keabop/Opalo?style=flat-square&label=versi%C3%B3n&color=C4553A"></a>
   <a href="LICENSE"><img alt="Licencia GPL-3.0" src="https://img.shields.io/badge/licencia-GPL--3.0-1C1D1F?style=flat-square"></a>
   <img alt="Windows 10 y 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-1C1D1F?style=flat-square">
 </p>
