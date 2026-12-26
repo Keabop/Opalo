@@ -368,7 +368,7 @@ namespace Lively.UI.WinUI.Views.Pages
 
         /// <summary>
         /// DesktopHut allows personal downloads only (no automated ones), so the user picks and downloads the wallpaper
-        /// on its site; Velvet Desktop watches the Downloads folder and installs the file that arrives.
+        /// on its site; Opalo watches the Downloads folder and installs the file that arrives.
         /// </summary>
         private async System.Threading.Tasks.Task AskForWallpaperAsync(DesktopModModel set)
         {
@@ -382,7 +382,7 @@ namespace Lively.UI.WinUI.Views.Pages
                 Content = new TextBlock
                 {
                     TextWrapping = TextWrapping.Wrap,
-                    Text = $"Se abrirá DesktopHut en tu navegador, en {recipe.DesktopHutName}. Descarga el fondo que te guste (sus fondos son gratis para uso personal) y Velvet Desktop lo detectará en tu carpeta de Descargas y lo pondrá de fondo junto con la capa.\n\nLa descarga la haces tú desde su web; Velvet Desktop no descarga nada por su cuenta."
+                    Text = $"Se abrirá DesktopHut en tu navegador, en {recipe.DesktopHutName}. Descarga el fondo que te guste (sus fondos son gratis para uso personal) y Opalo lo detectará en tu carpeta de Descargas y lo pondrá de fondo junto con la capa.\n\nLa descarga la haces tú desde su web; Opalo no descarga nada por su cuenta."
                 },
                 PrimaryButtonText = "Abrir DesktopHut",
                 CloseButtonText = "Ahora no",

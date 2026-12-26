@@ -15,7 +15,7 @@ using System.Windows.Media;
 namespace Lively.Views
 {
     /// <summary>
-    /// The Velvet Desktop dock: a topmost, never-activated strip along one screen edge, registered as an app bar.
+    /// The Opalo dock: a topmost, never-activated strip along one screen edge, registered as an app bar.
     /// The window is deeper than the bar so pop-ups have room; its region is cut to the visible shapes,
     /// so everywhere else clicks fall through to the windows below.
     /// </summary>
@@ -42,7 +42,7 @@ namespace Lively.Views
 
         /// <param name="folder">Page folder under assets (the dock, or the macOS menu bar).</param>
         /// <param name="popupSpaceDip">Room for pop-ups away from the edge while expanded.</param>
-        public DockWindow(string folder = "dock", string title = "Velvet Desktop Dock", int popupSpaceDip = 380)
+        public DockWindow(string folder = "dock", string title = "Opalo Dock", int popupSpaceDip = 380)
         {
             InitializeComponent();
             assetFolder = folder;
@@ -312,7 +312,7 @@ namespace Lively.Views
 
         private void RegisterAppBar()
         {
-            appBarMessage = RegisterWindowMessage("VelvetDesktopDockAppBar");
+            appBarMessage = RegisterWindowMessage("OpaloDockAppBar");
             var abd = NewAppBarData();
             abd.uCallbackMessage = appBarMessage;
             appBarRegistered = SHAppBarMessage(ABM_NEW, ref abd) != IntPtr.Zero;

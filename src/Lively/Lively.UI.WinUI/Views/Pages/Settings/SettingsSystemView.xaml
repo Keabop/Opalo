@@ -49,7 +49,7 @@
                         IsOpen="True"
                         Severity="Error">
                         <InfoBar.ActionButton>
-                            <HyperlinkButton NavigateUri="https://github.com/wallpaperly" ToolTipService.ToolTip="Documentación de Velvet Desktop">
+                            <HyperlinkButton NavigateUri="https://github.com/wallpaperly" ToolTipService.ToolTip="Documentación de Opalo">
                                 <HyperlinkButton.Content>
                                     <TextBlock x:Uid="TextLearnMore" TextWrapping="Wrap" />
                                 </HyperlinkButton.Content>
@@ -100,7 +100,7 @@
                         </controls:SettingsCard.HeaderIcon>
                     </controls:SettingsCard>
 
-                    <!--  Release channel switch removed: it downloaded Lively's own stable/beta builds, not Velvet Desktop's  -->
+                    <!--  Release channel switch removed: it downloaded Lively's own stable/beta builds, not Opalo's  -->
                 </StackPanel>
 
             </StackPanel>

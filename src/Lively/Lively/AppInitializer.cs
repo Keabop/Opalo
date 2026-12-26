@@ -81,7 +81,7 @@ namespace Lively
         {
             // Install any new asset collection if present, do this before restoring wallpaper incase wallpaper is updated.
             // Every start, not only after an update: the core's AssemblyVersion is fixed, so IsUpdated never comes on
-            // for Velvet Desktop releases. Only bundles newer than the installed one are extracted.
+            // for Opalo releases. Only bundles newer than the installed one are extracted.
             InstallWallpaperBundles();
 
             if (userSettings.Settings.IsUpdated || userSettings.Settings.IsFirstRun)

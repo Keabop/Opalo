@@ -168,7 +168,7 @@
                         IsOpen="True"
                         Severity="Informational">
                         <InfoBar.ActionButton>
-                            <HyperlinkButton NavigateUri="https://github.com/wallpaperly" ToolTipService.ToolTip="Documentación de Velvet Desktop">
+                            <HyperlinkButton NavigateUri="https://github.com/wallpaperly" ToolTipService.ToolTip="Documentación de Opalo">
                                 <HyperlinkButton.Content>
                                     <TextBlock x:Uid="TextLearnMore" TextWrapping="Wrap" />
                                 </HyperlinkButton.Content>

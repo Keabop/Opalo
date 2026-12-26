@@ -218,8 +218,8 @@ namespace Lively
                 }
             };
 
-            // No update checks: the updater looks at Lively's GitHub releases, which are not Velvet Desktop's.
-            // Velvet Desktop is updated by installing its own setup.
+            // No update checks: the updater looks at Lively's GitHub releases, which are not Opalo's.
+            // Opalo is updated by installing its own setup.
         }
 
         private IServiceProvider ConfigureServices()

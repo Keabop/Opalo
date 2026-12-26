@@ -192,7 +192,7 @@ namespace Lively.Services
 
                     // macOS Tahoe is a whole interface: while it is on it drives the dock and the Start menu itself,
                     // and the taskbar / Start menu mods wait. Turning it off hands them back.
-                    // GlassOS and Velvet Desktop are both whole interfaces run by the same engine; ours wins
+                    // GlassOS and Opalo are both whole interfaces run by the same engine; ours wins
                     // when both are on.
                     var glassOs = mods.FirstOrDefault(m => m.Id == Tahoe.TahoeService.ModId);
                     var desk = mods.FirstOrDefault(m => m.Id == Tahoe.TahoeService.DeskModId);
@@ -208,7 +208,7 @@ namespace Lively.Services
                         if (mod.Id == "wallpaperly.mod.taskbar.styler")
                         {
                             // The Windows 11 taskbar background cannot be restyled from outside Explorer, so the
-                            // mod is Velvet Desktop's own dock; the old accent/island approach stays off.
+                            // mod is Opalo's own dock; the old accent/island approach stays off.
                             if (!tahoeOn)
                                 Dock.DockService.Apply(mod);
                         }

@@ -33,7 +33,7 @@ Copy-Item "$icons\COPYING" "$dest\LICENSES\MacTahoe-icon-theme-GPL-3.0.txt" -For
 Copy-Item "$icons\AUTHORS" "$dest\LICENSES\MacTahoe-icon-theme-AUTHORS.txt" -Force -ErrorAction SilentlyContinue
 Copy-Item "$gtk\COPYING" "$dest\LICENSES\MacTahoe-gtk-theme-MIT.txt" -Force
 @"
-Iconos y fondos del mod "macOS Tahoe" de Velvet Desktop:
+Iconos y fondos del mod "macOS Tahoe" de Opalo:
 
 - MacTahoe icon theme, de Vince Liuice: https://github.com/vinceliuice/MacTahoe-icon-theme
   Licencia GPL-3.0 (ver MacTahoe-icon-theme-GPL-3.0.txt).

@@ -1283,7 +1283,7 @@ namespace Lively.Views
 
         public void SendTaskbarIslandToWeb()
         {
-            // The taskbar mod is drawn by the Velvet Desktop dock now; the island behind the Windows taskbar is unused.
+            // The taskbar mod is drawn by the Opalo dock now; the island behind the Windows taskbar is unused.
             SetTaskbarIslandMode(null);
         }
 

@@ -47,7 +47,7 @@ namespace Lively.Services.Mods
             if (sink != null)
                 return;
             // A message-only window receives the hotkey.
-            sink = new HwndSource(new HwndSourceParameters("VelvetDesktopAlwaysOnTop") { ParentWindow = new IntPtr(-3) });
+            sink = new HwndSource(new HwndSourceParameters("OpaloAlwaysOnTop") { ParentWindow = new IntPtr(-3) });
             sink.AddHook(WndProc);
             RegisterHotKey(sink.Handle, HotkeyId, 0x0008 | 0x0002 | 0x4000 /* WIN | CTRL | NOREPEAT */, 'T');
         });
@@ -177,13 +177,13 @@ namespace Lively.Services.Mods
             private static readonly (string group, (string keys, string what)[] items)[] Groups =
             {
                 ("Ventanas", new[] { ("Win + ← → ↑ ↓", "Ajustar la ventana a un lado"), ("Win + Z", "Diseños de ajuste"), ("Alt + Tab", "Cambiar de aplicación"),
-                    ("Win + Tab", "Vista de tareas"), ("Win + D", "Mostrar el escritorio"), ("Win + M", "Minimizar todo"), ("Win + Ctrl + T", "Siempre visible (Velvet Desktop)") }),
+                    ("Win + Tab", "Vista de tareas"), ("Win + D", "Mostrar el escritorio"), ("Win + M", "Minimizar todo"), ("Win + Ctrl + T", "Siempre visible (Opalo)") }),
                 ("Escritorios", new[] { ("Win + Ctrl + D", "Nuevo escritorio virtual"), ("Win + Ctrl + ← →", "Cambiar de escritorio"), ("Win + Ctrl + F4", "Cerrar este escritorio"),
                     ("Win + E", "Explorador de archivos"), ("Win + R", "Ejecutar"), ("Win + X", "Menú de inicio rápido") }),
                 ("Sistema", new[] { ("Win + I", "Configuración"), ("Win + A", "Configuración rápida"), ("Win + N", "Notificaciones y calendario"), ("Win + L", "Bloquear el equipo"),
                     ("Ctrl + Mayús + Esc", "Administrador de tareas"), ("Win + P", "Proyectar en otra pantalla"), ("Win + K", "Transmitir") }),
                 ("Texto y capturas", new[] { ("Win + Mayús + S", "Recortar la pantalla"), ("Win + Impr Pant", "Captura completa"), ("Win + V", "Historial del portapapeles"),
-                    ("Win + .", "Emojis y símbolos"), ("Win + H", "Dictado por voz"), ("Win + G", "Barra de juegos"), ("Ctrl + Mayús + Espacio", "Asistente IA (Velvet Desktop)") }),
+                    ("Win + .", "Emojis y símbolos"), ("Win + H", "Dictado por voz"), ("Win + G", "Barra de juegos"), ("Ctrl + Mayús + Espacio", "Asistente IA (Opalo)") }),
             };
 
             public GuideWindow()

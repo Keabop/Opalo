@@ -13,7 +13,7 @@ if ($UiOnly) {
     Get-Process -Name "Lively.UI.WinUI" -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue
 } else {
     # Primero la app principal: el Watchdog detecta su cierre y restaura la barra de tareas/area de trabajo.
-    $names = if ($CoreOnly) { @("Lively") } else { @("Lively", "Lively.UI.WinUI", "Velvet Desktop*") }
+    $names = if ($CoreOnly) { @("Lively") } else { @("Lively", "Lively.UI.WinUI", "Opalo*") }
     Get-Process -Name $names -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue
     $watchdog = Get-Process -Name "Lively.Watchdog" -ErrorAction SilentlyContinue
     if ($watchdog) { $watchdog | Wait-Process -Timeout 5 -ErrorAction SilentlyContinue }
@@ -30,7 +30,7 @@ if (-not $needsBuild) {
 }
 
 if ($needsBuild) {
-    Write-Host "Detectados cambios en el código fuente. Compilando Velvet Desktop antes de iniciar..." -ForegroundColor Yellow
+    Write-Host "Detectados cambios en el código fuente. Compilando Opalo antes de iniciar..." -ForegroundColor Yellow
     & (Join-Path $baseDir "build.ps1")
 }
 
@@ -118,22 +118,22 @@ function Start-AppDesktop($exe, $args) {
 
 $corePid = $null
 if ($UiOnly) {
-    Write-Host "Iniciando Velvet Desktop UI..." -ForegroundColor Cyan
+    Write-Host "Iniciando Opalo UI..." -ForegroundColor Cyan
     Start-AppDesktop $uiExe ""
 } elseif ($CoreOnly) {
-    Write-Host "Iniciando Velvet Desktop Core..." -ForegroundColor Cyan
+    Write-Host "Iniciando Opalo Core..." -ForegroundColor Cyan
     $corePid = Start-AppDesktop $coreExe ""
 } else {
-    Write-Host "Iniciando Velvet Desktop Core (servicio en segundo plano)..." -ForegroundColor Cyan
+    Write-Host "Iniciando Opalo Core (servicio en segundo plano)..." -ForegroundColor Cyan
     $corePid = Start-AppDesktop $coreExe ""
     
     Start-Sleep -Seconds 2
     
-    Write-Host "Iniciando Velvet Desktop UI (interfaz gráfica)..." -ForegroundColor Cyan
+    Write-Host "Iniciando Opalo UI (interfaz gráfica)..." -ForegroundColor Cyan
     Start-AppDesktop $uiExe ""
 }
 
-Write-Host "`n[OK] Velvet Desktop iniciado correctamente en el escritorio interactivo." -ForegroundColor Green
+Write-Host "`n[OK] Opalo iniciado correctamente en el escritorio interactivo." -ForegroundColor Green
 
 if ($corePid) {
     Wait-Process -Id $corePid

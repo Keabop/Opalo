@@ -1,4 +1,4 @@
-// Velvet Desktop Widgets Engine (Anti-Slop, Impeccable & Emil Kowalski Design)
+// Opalo Widgets Engine (Anti-Slop, Impeccable & Emil Kowalski Design)
 
 const BRAND_SVGS = {
     chrome: `<svg viewBox="0 0 24 24" class="app-svg"><path fill="#EA4335" d="M12 2C6.48 2 2 6.48 2 12c0 1.25.23 2.45.66 3.56L6.5 8.76C7.54 6.54 9.57 5 12 5h8.48C18.66 3.19 15.49 2 12 2z"/><path fill="#4285F4" d="M12 5c2.43 0 4.46 1.54 5.5 3.76l3.84-6.8C18.66 3.19 15.49 2 12 2v3z"/><path fill="#FBBC05" d="M21.34 8.44C21.77 9.55 22 10.75 22 12c0 5.52-4.48 10-10 10-.94 0-1.84-.13-2.7-.37l3.84-6.65C13.62 14.9 14.77 15 16 15c2.76 0 5-2.24 5-5 0-.54-.09-1.07-.26-1.56h.6z"/><path fill="#34A853" d="M12 22c-5.52 0-10-4.48-10-10 0-1.25.23-2.45.66-3.56l5.73 9.93C9.43 19.46 10.66 20 12 20v2z"/><circle fill="#FFFFFF" cx="12" cy="12" r="5"/><circle fill="#4285F4" cx="12" cy="12" r="3.6"/></svg>`,

@@ -18,7 +18,7 @@ namespace Lively.Models
         private string description = string.Empty;
 
         [ObservableProperty]
-        private string author = "Velvet Desktop";
+        private string author = "Opalo";
 
         [ObservableProperty]
         private string version = "1.0.0";

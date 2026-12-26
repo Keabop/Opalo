@@ -559,7 +559,7 @@ namespace Lively.Services.Mods
                 ShowInTaskbar = false;
                 ShowActivated = false;
                 Topmost = true;
-                Title = "Velvet Desktop Dynamic Island";
+                Title = "Opalo Dynamic Island";
                 Background = null;
                 Width = SystemParameters.PrimaryScreenWidth;
                 Height = HeightDip;
@@ -839,7 +839,7 @@ namespace Lively.Services.Mods
             /// <summary>Steps aside while a full-screen app (video, game) is in front, like the taskbar.</summary>
             public void UpdateFullscreen()
             {
-                // Under GlassOS's full-width bar it hangs from the bar's edge; Velvet Desktop's bar leaves the middle
+                // Under GlassOS's full-width bar it hangs from the bar's edge; Opalo's bar leaves the middle
                 // free, so there (and with no bar) it hangs from the screen's edge. It stays above other topmost windows.
                 double top = Tahoe.TahoeService.DeskActive ? 0 : Dock.DockService.TopReservePx / VisualTreeHelper.GetDpi(this).DpiScaleY;
                 if (Math.Abs(Top - top) > 0.5)

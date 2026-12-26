@@ -17,7 +17,7 @@ namespace Lively.Models
         private string description = string.Empty;
 
         [ObservableProperty]
-        private string author = "Quark Cloud Studios";
+        private string author = "Opalo";
 
         [ObservableProperty]
         private string version = "1.0.0";
@@ -80,7 +80,7 @@ namespace Lively.Models
         [ObservableProperty]
         private bool? minimizeToDock = false;
 
-        // Velvet Desktop options.
+        // Opalo options.
         [ObservableProperty]
         private bool? showTopBar = true;
 
@@ -91,7 +91,7 @@ namespace Lively.Models
         [ObservableProperty]
         private bool? dockMagnify = true;
 
-        /// <summary>Velvet Desktop accent: "Del tema" (the palette's own) or a colour name of the palette.</summary>
+        /// <summary>Opalo accent: "Del tema" (the palette's own) or a colour name of the palette.</summary>
         [ObservableProperty]
         private string deskAccent = "Del tema";
 

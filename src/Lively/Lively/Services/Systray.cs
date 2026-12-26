@@ -69,7 +69,7 @@ namespace Lively.Services
             notifyIcon.DoubleClick += (s, args) => runner.ShowUI();
             notifyIcon.ContextMenuStrip = new ContextMenuStrip();
             notifyIcon.Icon = appIcon;
-            notifyIcon.Text = "Velvet Desktop";
+            notifyIcon.Text = "Opalo";
             notifyIcon.Visible = userSettings.Settings.SysTrayIcon;
             var toolStripColor = Color.FromArgb(55, 55, 55);
             notifyIcon.ContextMenuStrip = new ContextMenuStrip
@@ -115,7 +115,7 @@ namespace Lively.Services
             notifyIcon.ContextMenuStrip.Items.Add(customiseWallpaperMenu);
             trayMenuItems[TrayMenuItem.customiseWallpaper] = customiseWallpaperMenu;
 
-            // No "update" entry: Velvet Desktop does not use Lively's update channel.
+            // No "update" entry: Opalo does not use Lively's update channel.
 
             var reportBugTrayMenu = new ToolStripMenuItem(GetMenuItemString(TrayMenuItem.reportBug), Properties.Icons.icons8_website_bug_96);
             reportBugTrayMenu.Click += (s, e) => windowService.ShowDiagnosticWindow();

@@ -33,10 +33,10 @@ namespace Lively.Services.Tahoe
         public const string ModId = "wallpaperly.mod.macos.tahoe";
         public const string DeskModId = "wallpaperly.mod.desktop";
 
-        // Velvet Desktop runs on this same engine with its own skin (tabs hanging from the screen edges like
+        // Opalo runs on this same engine with its own skin (tabs hanging from the screen edges like
         // the Dynamic Island, its themes as palettes, workspaces = virtual desktops, our launcher) and options.
         private static bool desk;
-        /// <summary>Velvet Desktop is on: its bar is tabs at the screen's ends, the middle stays free for the island.</summary>
+        /// <summary>Opalo is on: its bar is tabs at the screen's ends, the middle stays free for the island.</summary>
         public static bool DeskActive => desk;
         /// <summary>Palette key from hypr.css, plus ":accent" when the user picked one (e.g. "negro:pink").</summary>
         private static string deskVariant = "negro";
@@ -163,7 +163,7 @@ namespace Lively.Services.Tahoe
             {
                 if (showTopBar)
                 {
-                    menuBar = new DockWindow(Path.Combine("macos", "menubar"), "Velvet Desktop Menu Bar", 560);
+                    menuBar = new DockWindow(Path.Combine("macos", "menubar"), "Opalo Menu Bar", 560);
                     menuBar.MessageReceived += OnMessage;
                     menuBar.Open("top", barPx);
                     menuBar.ApplyStyle(BarStyle, blur, "top");
@@ -171,7 +171,7 @@ namespace Lively.Services.Tahoe
 
                 // Menus and Control Center: an activatable window so the system acrylic (real blur) applies,
                 // clipped to rounded glass. Parked off screen until needed.
-                panel = new StartMenuWindow(Path.Combine("macos", "panel"), "Velvet Desktop Glass Panel");
+                panel = new StartMenuWindow(Path.Combine("macos", "panel"), "Opalo Glass Panel");
                 panel.MessageReceived += OnPanelMessage;
                 panel.MenuClosed += _ => menuBar?.Post("panelClosed", null);
                 panel.Park();
@@ -182,7 +182,7 @@ namespace Lively.Services.Tahoe
             lastWorkspaces = null;
             if (desk && showTopBar)
                 workspaceTimer = new Timer(_ => PushWorkspaces(), null, 400, 700);
-            Logger.Info(desk ? "Velvet Desktop enabled." : "GlassOS enabled.");
+            Logger.Info(desk ? "Opalo enabled." : "GlassOS enabled.");
         }
 
         private static void Disable()
@@ -563,7 +563,7 @@ namespace Lively.Services.Tahoe
                 if (p.ProcessName.Equals("explorer", StringComparison.OrdinalIgnoreCase))
                     return "Escritorio";
                 if (p.ProcessName.StartsWith("Lively", StringComparison.OrdinalIgnoreCase))
-                    return "Velvet Desktop";
+                    return "Opalo";
 
                 var title = new System.Text.StringBuilder(256);
                 GetWindowText(fg, title, 256);

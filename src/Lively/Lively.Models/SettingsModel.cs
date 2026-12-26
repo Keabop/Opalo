@@ -157,7 +157,7 @@ namespace Lively.Models
         public SettingsModel()
         {
             SavedURL = "https://livelywallpaper.net/demo";
-            // Velvet Desktop: moving wallpapers rest while any app has the focus, and play again on the desktop.
+            // Opalo: moving wallpapers rest while any app has the focus, and play again on the desktop.
             ProcessMonitorAlgorithm = ProcessMonitorAlgorithm.foreground;
             WallpaperArrangement = WallpaperArrangement.per;
             ScreensaverArragement = WallpaperArrangement.per;

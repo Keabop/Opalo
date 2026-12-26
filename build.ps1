@@ -9,12 +9,12 @@ if (-not (Test-Path $dotnet)) {
 }
 
 Write-Host "=========================================" -ForegroundColor Cyan
-Write-Host " Compilando Velvet Desktop ($Configuration|$Platform)" -ForegroundColor Cyan
+Write-Host " Compilando Opalo ($Configuration|$Platform)" -ForegroundColor Cyan
 Write-Host "=========================================" -ForegroundColor Cyan
 
 # Cerrar instancias en ejecucion para liberar archivos dll
 # Primero la app principal: el Watchdog detecta su cierre y restaura la barra de tareas/area de trabajo.
-Get-Process -Name "Lively", "Lively.UI.WinUI", "Velvet Desktop*" -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue
+Get-Process -Name "Lively", "Lively.UI.WinUI", "Opalo*" -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue
 $watchdog = Get-Process -Name "Lively.Watchdog" -ErrorAction SilentlyContinue
 if ($watchdog) { $watchdog | Wait-Process -Timeout 5 -ErrorAction SilentlyContinue }
 Get-Process -Name "Lively.Watchdog" -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue

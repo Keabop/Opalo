@@ -14,7 +14,7 @@ namespace Lively.UI.WinUI.Views.LockScreen
             this.MinWidth = 1040;
             this.MinHeight = 660;
             this.SystemBackdrop = new MicaBackdrop();
-            this.Title = "Velvet Desktop - Editor y Vista Previa";
+            this.Title = "Opalo - Editor y Vista Previa";
             this.CenterOnScreen();
 
             contentFrame.Navigate(typeof(LockScreenEditorView), this);

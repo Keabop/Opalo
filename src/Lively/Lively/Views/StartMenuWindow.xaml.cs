@@ -15,7 +15,7 @@ using System.Windows.Media;
 namespace Lively.Views
 {
     /// <summary>
-    /// Host window of the Velvet Desktop Start menu: a WebView2 page over a native DWM acrylic backdrop.
+    /// Host window of the Opalo Start menu: a WebView2 page over a native DWM acrylic backdrop.
     /// </summary>
     public partial class StartMenuWindow : Window
     {
@@ -76,7 +76,7 @@ namespace Lively.Views
         private readonly string assetFolder;
 
         /// <param name="folder">Page folder under assets: the Start menu, or the macOS Tahoe glass panels.</param>
-        public StartMenuWindow(string folder = "start_menu", string title = "Velvet Desktop Start")
+        public StartMenuWindow(string folder = "start_menu", string title = "Opalo Start")
         {
             InitializeComponent();
             assetFolder = folder;

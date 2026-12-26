@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<title>Velvet Desktop · anuncio</title>
+<title>Opalo · anuncio</title>
 <!-- Frames a real scene (scene.html render) as an ad. Rendered by tools/render-promo.ps1. Hash: #img=&credit=&kind= -->
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -33,7 +33,7 @@
 <div class="credit" id="credit"></div>
 <div class="card">
   <div>
-    <div class="brand"><img src="../../VelvetDesktop.png" alt="">Velvet Desktop<span>por Quark Cloud Studios</span></div>
+    <div class="brand"><img src="../../VelvetDesktop.png" alt="">Opalo<span>por Opalo</span></div>
     <h1 id="title"></h1>
     <p id="sub"></p>
   </div>
@@ -51,7 +51,7 @@
     "story": ["Tu escritorio,<br>a tu manera.", "Fondos animados, widgets e isla dinámica para Windows."],
     "ad-tinta": ["Calma en tu escritorio.", "Widgets en tinta para fondos claros: fecha vertical, frases y más."],
     "story-tinta": ["Calma en<br>tu escritorio.", "Widgets en tinta para fondos claros: fecha vertical, frases y más."],
-  }[o.kind] || ["Velvet Desktop", ""];
+  }[o.kind] || ["Opalo", ""];
   document.getElementById("shot").src = o.img || "";
   document.getElementById("title").innerHTML = copy[0];
   document.getElementById("sub").textContent = copy[1];

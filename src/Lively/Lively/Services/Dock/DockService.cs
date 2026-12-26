@@ -16,7 +16,7 @@ using System.Windows;
 namespace Lively.Services.Dock
 {
     /// <summary>
-    /// Velvet Desktop's own taskbar ("Windows 11 Taskbar Styler" mod). The Windows taskbar is hidden with public
+    /// Opalo's own taskbar ("Windows 11 Taskbar Styler" mod). The Windows taskbar is hidden with public
     /// APIs (auto-hide + hidden window) and our dock takes its edge as a registered app bar. Everything is
     /// restored when the mod is turned off, when the app exits, and on the next start after a crash.
     /// </summary>
@@ -114,14 +114,14 @@ namespace Lively.Services.Dock
         private static int tahoeIconDip = 46;
         private static bool tahoeMagnify = true;
 
-        /// <summary>Velvet Desktop: real app icons (not the MacTahoe set) and our own look.</summary>
+        /// <summary>Opalo: real app icons (not the MacTahoe set) and our own look.</summary>
         public static bool DeskSkin { get; private set; }
 
         private static void Configure(bool on, string newStyle, int newBlur, bool tahoe)
         {
             lock (syncLock)
             {
-                // Velvet Desktop is closing: nothing may bring the dock back (a new window then held up the exit).
+                // Opalo is closing: nothing may bring the dock back (a new window then held up the exit).
                 if (stopped)
                     return;
                 // Switching between the taskbar mod and Tahoe changes edge and size: rebuild the dock.
@@ -142,7 +142,7 @@ namespace Lively.Services.Dock
                 OnUi(() =>
                 {
                     window?.ApplyStyle(style, blur, edge);
-                    // Icon size and magnification belong to the macOS-style Dock (GlassOS / Velvet Desktop). Sent
+                    // Icon size and magnification belong to the macOS-style Dock (GlassOS / Opalo). Sent
                     // to the taskbar mod, they made its icons 46-48 px every time any mod setting was saved.
                     if (tahoeMode)
                         window?.Post("dockOptions", new { icon = tahoeIconDip, magnify = tahoeMagnify });
@@ -150,7 +150,7 @@ namespace Lively.Services.Dock
             Refresh();
         }
 
-        /// <summary>Set for good once Velvet Desktop starts closing (Stop is only called at exit).</summary>
+        /// <summary>Set for good once Opalo starts closing (Stop is only called at exit).</summary>
         private static bool stopped;
 
         public static void Stop()

@@ -60,7 +60,7 @@ namespace Lively.UI.Shared.ViewModels
             ApplyFilter();
         }
 
-        /// <summary>The page lists the customization layers (GlassOS, Velvet Desktop) instead of the mods.</summary>
+        /// <summary>The page lists the customization layers (GlassOS, Opalo) instead of the mods.</summary>
         [ObservableProperty]
         [NotifyPropertyChangedFor(nameof(IsModsSection))]
         private bool showLayers;

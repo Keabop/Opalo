@@ -13,7 +13,7 @@ namespace Lively.Helpers
     /// Live copy of one window through Windows.Graphics.Capture: the GPU hands over a frame each time the window's
     /// content changes, at the content's own rate (a 60 fps video gives 60 frames, a still desktop none), without
     /// stalling it the way PrintWindow does. Only the part someone asked for (<see cref="Want"/>) is read back.
-    /// It reads the window itself, so Velvet Desktop's own windows on top are never in the frames.
+    /// It reads the window itself, so Opalo's own windows on top are never in the frames.
     /// </summary>
     internal sealed class WgcCapture : IDisposable
     {

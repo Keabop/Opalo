@@ -518,7 +518,7 @@ function buildApps(p) {
     }
     p.body.append(el('div', 'pb-title', p.title || 'Apps'));
     if (!p.apps.length) {
-        p.body.append(el('div', 'empty', 'Añade apps a este cajón en Velvet Desktop › Isla dinámica.'));
+        p.body.append(el('div', 'empty', 'Añade apps a este cajón en Opalo › Isla dinámica.'));
         return;
     }
     const grid = el('div', 'apps-grid');
@@ -613,7 +613,7 @@ function buildMusic(p) {
 function buildPhoto(p) {
     if (!p.photo) {
         p.face.innerHTML = svg(ICON.photo, 'glyph');
-        p.body.append(el('div', 'empty', 'Elige una foto en Velvet Desktop › Isla dinámica.'));
+        p.body.append(el('div', 'empty', 'Elige una foto en Opalo › Isla dinámica.'));
         return;
     }
     const thumb = el('div', 'thumb');
@@ -645,7 +645,7 @@ function playAt(p, i) {
     now = { pod: p, i };
     audio.src = p.songs[i].url;
     audio.play().catch(() => { });
-    try { navigator.mediaSession.metadata = new MediaMetadata({ title: p.songs[i].name, artist: p.title || 'Velvet Desktop' }); } catch { }
+    try { navigator.mediaSession.metadata = new MediaMetadata({ title: p.songs[i].name, artist: p.title || 'Opalo' }); } catch { }
     musicUi();
 }
 

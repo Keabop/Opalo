@@ -11,7 +11,7 @@ using Windows.Devices.Radios;
 namespace Lively.Services.ControlCenter
 {
     /// <summary>
-    /// "Centro de control" mod: Velvet Desktop's own Quick Settings in place of the Windows one. Win+A, the quick
+    /// "Centro de control" mod: Opalo's own Quick Settings in place of the Windows one. Win+A, the quick
     /// settings button of the Windows taskbar and the one of the Taskbar Styler open it. The page
     /// (assets/control_center) draws every theme; the shared glass panel window hosts it over a live capture of
     /// what is behind, like the macOS Control Center.
@@ -162,7 +162,7 @@ namespace Lively.Services.ControlCenter
 
         private static Views.StartMenuWindow CreateWindow()
         {
-            var w = new Views.StartMenuWindow("control_center", "Velvet Desktop Control Center");
+            var w = new Views.StartMenuWindow("control_center", "Opalo Control Center");
             w.MessageReceived += OnMessage;
             w.Park();
             return w;

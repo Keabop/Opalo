@@ -23,7 +23,7 @@ const vertical = () => edge === 'left' || edge === 'right';
 function applyStyle(s) {
     edge = s.edge || 'bottom';
     const fit = FIT_STYLES.includes(s.style) || s.style.startsWith('desk-');
-    // Velvet Desktop (desk-*) uses the macOS-style dock layout with its own look.
+    // Opalo (desk-*) uses the macOS-style dock layout with its own look.
     const mac = s.style.startsWith('macos') || s.style.startsWith('desk');
     // Taskbar styles use the stylesheet's icon sizes: drop any size a macOS-style Dock left on the page.
     if (!mac) {
@@ -154,7 +154,7 @@ function bounce(el) {
 // ---------- macOS magnification ----------
 const MAG = { base: 46, max: 1.3, reach: 110 };
 
-// Velvet Desktop options: icon size and whether icons grow under the pointer.
+// Opalo options: icon size and whether icons grow under the pointer.
 function applyDockOptions(o) {
     if (!o) return;
     const size = Math.max(32, Math.min(72, Number(o.icon) || 46));
@@ -441,7 +441,7 @@ function reportShapes() {
             const r = $('appsShape').getBoundingClientRect();
             shapes.push({ x: r.left - 40, y: Math.max(0, r.top - 70), w: r.width + 80, h: window.innerHeight - Math.max(0, r.top - 70), r: 0 });
         } else if (document.body.classList.contains('desk') && edge === 'bottom') {
-            // Velvet Desktop: the dock and its shoulders, down to the screen edge.
+            // Opalo: the dock and its shoulders, down to the screen edge.
             const r = $('appsShape').getBoundingClientRect();
             shapes.push({ x: r.left - 12, y: r.top, w: r.width + 24, h: window.innerHeight - r.top, r: 0 });
         } else if (document.body.classList.contains('full')) {

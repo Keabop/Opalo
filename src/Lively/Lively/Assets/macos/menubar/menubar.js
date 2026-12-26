@@ -32,7 +32,7 @@ document.querySelectorAll('.mb[data-menu]').forEach(btn => {
     // The host decides open vs close (the click may already have closed the panel by deactivating it).
     btn.addEventListener('mousedown', e => {
         e.stopPropagation();
-        // Velvet Desktop: the logo opens our launcher instead of the system menu.
+        // Opalo: the logo opens our launcher instead of the system menu.
         if (btn.classList.contains('logo') && document.body.classList.contains('skin-desk')) {
             post({ action: 'launcher' });
             return;
@@ -50,7 +50,7 @@ document.addEventListener('contextmenu', e => e.preventDefault());
 
 function reportShapes() {
     requestAnimationFrame(() => {
-        // Velvet Desktop: only the islands are part of the window, clicks between them reach the desktop.
+        // Opalo: only the islands are part of the window, clicks between them reach the desktop.
         const shapes = document.body.classList.contains('skin-desk')
             ? [...document.querySelectorAll('.isl')].filter(el => el.offsetWidth).map(el => {
                 const r = el.getBoundingClientRect();
@@ -75,7 +75,7 @@ setInterval(tick, 1000);
 tick();
 
 // ---------- Host ----------
-// Workspaces (Velvet Desktop): one pill per Windows virtual desktop; clicking switches, + adds one.
+// Workspaces (Opalo): one pill per Windows virtual desktop; clicking switches, + adds one.
 function renderWorkspaces(count, current) {
     const ws = $('ws');
     ws.textContent = '';
@@ -115,7 +115,7 @@ function onHostMessage(e) {
     if (typeof data === 'string') { try { data = JSON.parse(data); } catch { return; } }
     if (!data) return;
     if (data.action === 'style') {
-        // GlassOS: tahoe-light / tahoe-dark. Velvet Desktop: desk-<palette>[:<accent>] (hypr.css).
+        // GlassOS: tahoe-light / tahoe-dark. Opalo: desk-<palette>[:<accent>] (hypr.css).
         const style = data.state.style || '';
         const desk = style.startsWith('desk-');
         const [pal, acc] = desk ? style.slice(5).split(':') : [];

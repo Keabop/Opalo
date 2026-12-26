@@ -13,7 +13,7 @@ const THEMES = {
     onlysearch: 'theme-onlysearch',
     launchpad: 'theme-launchpad',
     spotlight: 'theme-spotlight',
-    // Velvet Desktop's launcher: the start menu layout in our own look.
+    // Opalo's launcher: the start menu layout in our own look.
     desklauncher: 'theme-liquidglass2 theme-desk'
 };
 const MAC_BASE = 'https://macos.wallpaperly/';
@@ -94,7 +94,7 @@ function applyLook() {
     document.body.classList.toggle('compact', !!state.compact);
     document.body.classList.toggle('dark', !!state.dark);
     document.body.classList.toggle('tahoe', !!state.tahoe);
-    // Velvet Desktop: variant = <palette>[:<accent>] (hypr.css).
+    // Opalo: variant = <palette>[:<accent>] (hypr.css).
     if (state.desk) {
         const [pal, acc] = (state.variant || 'negro').split(':');
         // The search (spotlight) takes the launcher's look too.
@@ -102,7 +102,7 @@ function applyLook() {
         if (acc) document.body.classList.add(`acc-${acc}`);
     }
     $('recSec').classList.toggle('hidden', !!state.hideRecommended);
-    q.placeholder = key === 'spotlight' ? (state.desk ? 'Buscar en Velvet Desktop' : 'Buscar en GlassOS') : key === 'launchpad' ? 'Buscar' : key === 'desklauncher' ? 'Buscar…' : 'Busca aplicaciones y documentos';
+    q.placeholder = key === 'spotlight' ? (state.desk ? 'Buscar en Opalo' : 'Buscar en GlassOS') : key === 'launchpad' ? 'Buscar' : key === 'desklauncher' ? 'Buscar…' : 'Busca aplicaciones y documentos';
 }
 
 // ---------- Launchpad: all apps in pages of icons ----------
@@ -384,7 +384,7 @@ function applyBehind(b) {
         for (const el of [menu, document.querySelector('.search')]) {
             if (!el) continue;
             LiquidGlass.detach(el);
-            // Velvet Desktop: a solid sheet, no glass.
+            // Opalo: a solid sheet, no glass.
             if (b && !document.body.classList.contains('theme-desk')) LiquidGlass.attach(el, shared ? { frost: el === menu ? 4 : 3 } : { lensOnly: true });
         }
     if (!b) return null;

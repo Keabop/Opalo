@@ -121,7 +121,7 @@ namespace Lively.UI.WinUI
         {
             if (!EnsureCoreRunning())
             {
-                _ = NativeMethods.MessageBox(IntPtr.Zero, "No se pudo iniciar el servicio en segundo plano de Velvet Desktop. Ejecuta Lively.exe.", "Velvet Desktop", 16);
+                _ = NativeMethods.MessageBox(IntPtr.Zero, "No se pudo iniciar el servicio en segundo plano de Opalo. Ejecuta Lively.exe.", "Opalo", 16);
                 //Sad dev noises.. this.Exit() does not work without Window: https://github.com/microsoft/microsoft-ui-xaml/issues/5931
                 Process.GetCurrentProcess().Kill();
             }

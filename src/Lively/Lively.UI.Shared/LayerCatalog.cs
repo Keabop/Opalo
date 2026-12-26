@@ -73,12 +73,12 @@ namespace Lively.UI.Shared
                     new LayerPart("Minimizar hacia el Dock", "Las ventanas se minimizan hacia el Dock (reinicia el Explorador).", "", nameof(Lively.Models.DesktopModModel.MinimizeToDock)),
                 }),
             new("wallpaperly.mod.desktop", "ms-appx:///Assets/Layers/desktop.jpg",
-                "El escritorio de Velvet Desktop: piezas que cuelgan del borde, como la isla.",
+                "El escritorio de Opalo: piezas que cuelgan del borde, como la isla.",
                 new[]
                 {
                     "Una barra en pestañas que cuelgan del borde superior, con tus escritorios virtuales y el reloj; el centro queda libre para la isla.",
                     "Un dock que sube desde el borde inferior y un lanzador propio.",
-                    "Ocho temas (los de la isla) con el coral de Velvet Desktop o el acento que elijas.",
+                    "Ocho temas (los de la isla) con el coral de Opalo o el acento que elijas.",
                     "Sustituye a los mods de barra y menú mientras está activa."
                 },
                 new[]

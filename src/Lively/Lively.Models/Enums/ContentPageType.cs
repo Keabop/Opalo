@@ -12,7 +12,7 @@ namespace Lively.Models.Enums
         settingsWallpaper,
         settingsScreensaver,
         settingsSystem,
-        /// <summary>Customization layers: whole interfaces (GlassOS, Velvet Desktop), shown apart from the mods.</summary>
+        /// <summary>Customization layers: whole interfaces (GlassOS, Opalo), shown apart from the mods.</summary>
         layers,
         /// <summary>The Dynamic Island and its pods (its own feature, not a mod).</summary>
         island

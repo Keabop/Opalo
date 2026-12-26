@@ -11,14 +11,14 @@ using System.Windows;
 namespace Lively.Services.StartMenu
 {
     /// <summary>
-    /// Velvet Desktop's own Start menu ("Buscador de Apps &amp; MenÃº de Inicio" mod). While the mod is on, the Windows key
+    /// Opalo's own Start menu ("Buscador de Apps &amp; MenÃº de Inicio" mod). While the mod is on, the Windows key
     /// and the taskbar Start button open this menu instead of the system one; turning the mod off gives them back.
     /// </summary>
     public static class StartMenuService
     {
         private static readonly NLog.Logger Logger = NLog.LogManager.GetCurrentClassLogger();
         // Lets other processes (and the command line) open the menu: SetEvent on this name toggles it.
-        public const string ToggleEventName = @"Local\VelvetDesktopStartMenuToggle";
+        public const string ToggleEventName = @"Local\OpaloStartMenuToggle";
 
         private static readonly object syncLock = new();
         private static StartMenuHook hook;
@@ -37,7 +37,7 @@ namespace Lively.Services.StartMenu
 
         // macOS Tahoe mod: Windows key -> Launchpad, Alt+Space -> Spotlight, light/dark from the mod.
         private static bool tahoeMode;
-        // Velvet Desktop: our launcher (DeskLauncher) and real app icons instead of Launchpad / MacTahoe.
+        // Opalo: our launcher (DeskLauncher) and real app icons instead of Launchpad / MacTahoe.
         private static bool deskMode;
         private static string deskVariant;
         private static bool tahoeDark;
@@ -137,7 +137,7 @@ namespace Lively.Services.StartMenu
                 window ??= CreateWindow();
                 _ = window.EnsureInitializedAsync();
             });
-            Logger.Info("Velvet Desktop Start menu enabled.");
+            Logger.Info("Opalo Start menu enabled.");
         }
 
         private static void Disable()
@@ -154,7 +154,7 @@ namespace Lively.Services.StartMenu
             toggleThread = null;
             toggleEvent?.Dispose();
             toggleEvent = null;
-            Logger.Info("Velvet Desktop Start menu disabled, Windows Start menu restored.");
+            Logger.Info("Opalo Start menu disabled, Windows Start menu restored.");
         }
 
         public static void Stop()
@@ -164,7 +164,7 @@ namespace Lively.Services.StartMenu
         }
 
         /// <summary>
-        /// Start button of the Velvet Desktop dock (physical pixels), used instead of the hidden Windows one.
+        /// Start button of the Opalo dock (physical pixels), used instead of the hidden Windows one.
         /// Set by the dock when it opens the menu; cleared when the dock is turned off.
         /// </summary>
         public static TaskbarLayoutProbe.PixelRect? DockAnchor { get; set; }

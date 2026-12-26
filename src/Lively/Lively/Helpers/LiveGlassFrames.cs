@@ -106,7 +106,7 @@ namespace Lively.Helpers
         private static bool Contains(IntPtr hwnd, int x, int y) => GetWindowRect(hwnd, out var r) && x >= r.L && x < r.R && y >= r.T && y < r.B;
 
         /// <summary>
-        /// Visible app windows from the front to the back, without Velvet Desktop's own (island, Dock, widgets), the
+        /// Visible app windows from the front to the back, without Opalo's own (island, Dock, widgets), the
         /// desktop and click-through overlays: what a glass piece over the screen actually has behind it.
         /// </summary>
         private static List<IntPtr> WindowsTopToBottom()

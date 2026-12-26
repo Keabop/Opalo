@@ -322,7 +322,7 @@
                                                                     Click="ModOption_Changed" />
                                                             </StackPanel>
 
-                                                            <!--  Velvet Desktop Options  -->
+                                                            <!--  Opalo Options  -->
                                                             <StackPanel Spacing="2" Visibility="{x:Bind IsDeskMod, Mode=OneWay, Converter={StaticResource BoolToVisibilityConverter}}">
                                                                 <Grid Margin="0,0,0,4" ColumnSpacing="8">
                                                                     <Grid.ColumnDefinitions>
@@ -508,7 +508,7 @@
                     x:Name="DetailCredit"
                     FontSize="11.5"
                     Foreground="{ThemeResource TextFillColorTertiaryBrush}"
-                    Text="Los fondos de DesktopHut son de sus autores y de DesktopHut: se descargan desde su web, para uso personal. Las vistas previas son de Velvet Desktop."
+                    Text="Los fondos de DesktopHut son de sus autores y de DesktopHut: se descargan desde su web, para uso personal. Las vistas previas son de Opalo."
                     TextWrapping="Wrap"
                     Visibility="Collapsed" />
             </StackPanel>

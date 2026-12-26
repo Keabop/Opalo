@@ -201,7 +201,7 @@ LiquidGlass.attach($('glass'), { lensOnly: true });
 // Control Center: the window is transparent between the tiles (the live desktop shows there); under each tile
 // goes its slice of the capture, which the tile's lens refracts and frosts.
 function applyLiquidGlass() {
-    const desk = document.body.classList.contains('desk'); // Velvet Desktop: solid tiles, no glass
+    const desk = document.body.classList.contains('desk'); // Opalo: solid tiles, no glass
     for (const el of cc.querySelectorAll('.tile'))
         desk ? LiquidGlass.detach(el) : LiquidGlass.attach(el, { wallpaper: true });
     LiquidGlass.refresh();
@@ -288,7 +288,7 @@ function onHostMessage(e) {
         const loaded = applyBehind(data.behind);
         ctx = Object.assign(ctx, s);
         document.body.classList.toggle('dark', !!s.dark);
-        // Velvet Desktop: desk = <palette>[:<accent>] (hypr.css); the sheet is solid, not glass.
+        // Opalo: desk = <palette>[:<accent>] (hypr.css); the sheet is solid, not glass.
         document.body.className = document.body.className.replace(/\b(desk|pal-\S+|acc-\S+)\b/g, '').trim();
         if (s.desk) {
             const [pal, acc] = s.desk.split(':');

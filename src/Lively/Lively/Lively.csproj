@@ -2,7 +2,7 @@
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
-    <AssemblyTitle>Velvet Desktop</AssemblyTitle>
+    <AssemblyTitle>Opalo</AssemblyTitle>
     <TargetFramework>net9.0-windows10.0.18362.0</TargetFramework>
     <UseWPF>true</UseWPF>
     <StartupObject></StartupObject>
@@ -29,7 +29,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <!-- Local Plugins folder; TranslucentTB is third-party software Velvet Desktop does not ship. -->
+    <!-- Local Plugins folder; TranslucentTB is third-party software Opalo does not ship. -->
     <Content Include="Plugins\**" Exclude="Plugins\TranslucentTB\**">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>

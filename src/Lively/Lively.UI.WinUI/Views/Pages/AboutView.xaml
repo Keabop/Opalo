@@ -37,7 +37,7 @@
                     FontFamily="Segoe UI Variable Display"
                     FontSize="30"
                     FontWeight="SemiBold"
-                    Text="Velvet Desktop" />
+                    Text="Opalo" />
                 <TextBlock
                     HorizontalAlignment="Center"
                     FontSize="14"
@@ -63,7 +63,7 @@
                     <TextBlock
                         FontSize="15"
                         FontWeight="SemiBold"
-                        Text="Qué es Velvet Desktop" />
+                        Text="Qué es Opalo" />
                     <TextBlock
                         Foreground="{ThemeResource TextFillColorSecondaryBrush}"
                         Text="Fondos animados, widgets y un escritorio completo de cristal para Windows. Todo hecho por nosotros, ligero y sin programas de terceros."
@@ -97,7 +97,7 @@
                     <FontIcon Grid.Row="2" Foreground="{ThemeResource AccentTextFillColorPrimaryBrush}" Glyph="&#xE80F;" />
                     <StackPanel Grid.Row="2" Grid.Column="1">
                         <TextBlock FontWeight="SemiBold" Text="Escritorios completos" />
-                        <TextBlock Foreground="{ThemeResource TextFillColorSecondaryBrush}" Text="Velvet Desktop y GlassOS: barra superior, Dock, launcher y Centro de control." TextWrapping="Wrap" />
+                        <TextBlock Foreground="{ThemeResource TextFillColorSecondaryBrush}" Text="Opalo y GlassOS: barra superior, Dock, launcher y Centro de control." TextWrapping="Wrap" />
                     </StackPanel>
                     <FontIcon Grid.Row="3" Foreground="{ThemeResource AccentTextFillColorPrimaryBrush}" Glyph="&#xEA86;" />
                     <StackPanel Grid.Row="3" Grid.Column="1">
@@ -126,7 +126,7 @@
                 </Grid>
             </Border>
 
-            <!--  Credits: required by the open-source licences of the parts Velvet Desktop is built on  -->
+            <!--  Credits: required by the open-source licences of the parts Opalo is built on  -->
             <TextBlock
                 Margin="4,4,4,0"
                 FontSize="11"

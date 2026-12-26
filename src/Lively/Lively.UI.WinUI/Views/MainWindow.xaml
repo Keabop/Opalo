@@ -15,7 +15,7 @@
     xmlns:toolkit="using:CommunityToolkit.WinUI.Controls"
     xmlns:ui="using:CommunityToolkit.WinUI"
     xmlns:winex="using:WinUIEx"
-    Title="Velvet Desktop"
+    Title="Opalo"
     Width="875"
     Height="875"
     MinWidth="700"
@@ -107,7 +107,7 @@
                 Margin="4,0,0,0"
                 VerticalAlignment="Center"
                 Style="{StaticResource CaptionTextBlockStyle}"
-                Text="Velvet Desktop" />
+                Text="Opalo" />
             <AutoSuggestBox
                 x:Name="SearchBox"
                 x:Uid="SearchBox"
@@ -184,7 +184,7 @@
                             FontFamily="Segoe UI Variable Display"
                             FontSize="17"
                             FontWeight="SemiBold"
-                            Text="Velvet Desktop" />
+                            Text="Opalo" />
                         <TextBlock
                             FontSize="11"
                             Foreground="{ThemeResource TextFillColorTertiaryBrush}"
@@ -264,7 +264,7 @@
                     <Button Command="{Binding OpenAboutCommand}" Style="{StaticResource SidebarButtonStyle}">
                         <StackPanel Orientation="Horizontal" Spacing="12">
                             <FontIcon FontSize="15" Glyph="&#xE946;" />
-                            <TextBlock Text="Acerca de Velvet Desktop" />
+                            <TextBlock Text="Acerca de Opalo" />
                         </StackPanel>
                     </Button>
                 </StackPanel>
