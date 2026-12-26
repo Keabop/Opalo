@@ -22,7 +22,7 @@ canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
 <div id="info"><div id="hint">Pon música en Spotify, YouTube Music u otra app<br>y su carátula girará en el disco.</div><div id="title"></div><div id="artist"></div><div id="album"></div></div>
 <script>
 // A spinning record with the cover of the track playing in Windows as its label, and a ring visualizer around it.
-// Lively calls livelyCurrentTrack (Arguments: --system-nowplaying true) and livelyAudioListener (Type 2, webaudio).
+// Opalo calls opaloCurrentTrack (Arguments: --system-nowplaying true) and livelyAudioListener (Type 2, webaudio).
 const $ = id => document.getElementById(id);
 const c = $('c'), ctx = c.getContext('2d');
 let W, H, cover = null, audio = new Array(128).fill(0), peak = 1e-3, ring = new Array(90).fill(0), angle = 0, spin = 0, quietFor = 99, accent = [200, 160, 255];
@@ -59,8 +59,8 @@ function showTrack(t) {
   };
   img.src = 'data:image/png;base64,' + t.Thumbnail;
 }
-function livelyCurrentTrack(data) { try { showTrack(JSON.parse(data)); } catch (e) { showTrack(null); } }
-function livelyAudioListener(arr) { audio = arr; }
+function opaloCurrentTrack(data) { try { showTrack(JSON.parse(data)); } catch (e) { showTrack(null); } }
+function opaloAudioListener(arr) { audio = arr; }
 
 function resize() {
   const k = Math.min(devicePixelRatio || 1, 1920 / innerWidth);
@@ -89,7 +89,7 @@ function drawRecord(cx, cy, R) {
     g.addColorStop(0, '#e05a8a'); g.addColorStop(1, '#6a4be0');
     ctx.fillStyle = g; ctx.fillRect(-R, -R, R * 2, R * 2);
     ctx.fillStyle = 'rgba(255,255,255,0.9)'; ctx.font = `700 ${R * 0.07}px Segoe UI`; ctx.textAlign = 'center';
-    ctx.fillText('VELVET DESKTOP', 0, -R * 0.14);
+    ctx.fillText('OPALO', 0, -R * 0.14);
   }
   ctx.restore();
   ctx.fillStyle = '#0c0c0e';
@@ -170,9 +170,9 @@ if (location.hash === '#demo') {
   g.fillStyle = gr; g.fillRect(0, 0, 300, 300);
   g.strokeStyle = 'rgba(255,255,255,0.85)'; g.lineWidth = 10;
   for (let i = 0; i < 5; i++) { g.beginPath(); g.arc(150, 150, 30 + i * 28, 0.3 * i, 0.3 * i + 3.5); g.stroke(); }
-  livelyCurrentTrack(JSON.stringify({ Title: 'Ondas de verano', Artist: 'Artista de ejemplo', AlbumTitle: 'Costa', Thumbnail: cv.toDataURL('image/png').split(',')[1] }));
+  opaloCurrentTrack(JSON.stringify({ Title: 'Ondas de verano', Artist: 'Artista de ejemplo', AlbumTitle: 'Costa', Thumbnail: cv.toDataURL('image/png').split(',')[1] }));
   let k = 0;
-  setInterval(() => { k++; livelyAudioListener(Array.from({ length: 128 }, (_, i) => Math.max(0, (Math.sin(i * 0.31 + k * 0.35) * 0.5 + 0.6) * Math.exp(-i / 45)))); }, 33);
+  setInterval(() => { k++; opaloAudioListener(Array.from({ length: 128 }, (_, i) => Math.max(0, (Math.sin(i * 0.31 + k * 0.35) * 0.5 + 0.6) * Math.exp(-i / 45)))); }, 33);
 }
 </script>
 </body>

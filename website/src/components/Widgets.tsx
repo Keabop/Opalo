@@ -1,6 +1,6 @@
 import { Reveal, SectionTitle } from './ui'
 
-// Real renders of Velvet Desktop widgets, each on one of its wallpapers.
+// Real renders of Opalo widgets, each on one of its wallpapers.
 const tiles = [
   { widget: 'timewords', bg: '/img/aurora.jpg', alt: 'Reloj que dice la hora con palabras, sobre el fondo Aurora boreal', cls: 'lg:col-span-2 lg:row-span-2', w: 'w-[38%]' },
   { widget: 'tategaki', bg: '/img/flow.jpg', alt: 'Reloj vertical en japonés sobre el fondo Gradiente fluido', cls: 'lg:row-span-2', w: 'w-[58%]' },

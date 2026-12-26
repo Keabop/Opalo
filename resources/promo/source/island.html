@@ -76,7 +76,7 @@
   onHostMessage({ data: { action: 'media', state: { Title: 'Mañana tranquila', Artist: 'Estudio en casa', Playing: true, Position: 82, Duration: 214, Art: o.art || '' } } });
   if (o.state === 'player') { hover = true; render(); }
   // Late, so it is still on screen when the headless render takes its picture.
-  if (o.state === 'notify') setTimeout(() => onHostMessage({ data: { action: 'notify', state: { app: 'Opalo', title: 'Fondo aplicado', body: 'Duna 45 ya está en tu escritorio.', icon: '../../VelvetDesktop.png' } } }), 4500);
+  if (o.state === 'notify') setTimeout(() => onHostMessage({ data: { action: 'notify', state: { app: 'Opalo', title: 'Fondo aplicado', body: 'Duna 45 ya está en tu escritorio.', icon: '../../Opalo.png' } } }), 4500);
   if (o.open) setTimeout(() => { const p = pods.length && Function('return pods')().find(q => q.id === o.open); if (p) setOpen(p, true); }, 300);
 })();
 </script>

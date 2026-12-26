@@ -82,7 +82,7 @@ export function IslandStory() {
       <div className="mt-10 grid gap-10 lg:mt-4 lg:grid-cols-[minmax(0,1.25fr)_minmax(0,0.75fr)] lg:gap-16">
         <div className="lg:sticky lg:top-24 lg:h-[calc(100dvh-8rem)] lg:self-start lg:pt-10">
           <div className="lift relative aspect-[16/10] w-full overflow-hidden rounded-[20px] ring-1 ring-line lg:aspect-auto lg:h-full">
-            {/* One of Velvet Desktop's animated wallpapers, live, under the island. */}
+            {/* One of Opalo's animated wallpapers, live, under the island. */}
             <iframe
             style={{ colorScheme: 'normal' }}
               src="/wallpapers/aurora/index.html"
@@ -95,7 +95,7 @@ export function IslandStory() {
             style={{ colorScheme: 'normal' }}
               ref={frame}
               src="/island-demo/index.html#theme=negro"
-              title="Isla dinámica de Velvet Desktop (demostración)"
+              title="Isla dinámica de Opalo (demostración)"
               className="absolute inset-x-0 top-0 h-[75%] w-full"
               loading="lazy"
             />

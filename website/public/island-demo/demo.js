@@ -1,5 +1,5 @@
 'use strict';
-// Website demo of Velvet Desktop's Dynamic Island: the app's own island page (island.js / island.css), fed with sample
+// Website demo of Opalo's Dynamic Island: the app's own island page (island.js / island.css), fed with sample
 // data instead of the desktop host. The page around it can steer it with postMessage({ wl: ... }).
 // Options in the hash: #theme=aurora&joined=1&pods=0&auto=1
 
@@ -26,11 +26,11 @@
     const sendPods = () => onHostMessage({ data: { action: 'pods', state: { joined, theme, color: '#ff6a45', pods: demoPods } } });
 
     // What is playing (the island's mini view and, on hover, the player).
-    const media = { Title: 'Olas al atardecer', Artist: 'Velvet Desktop', Playing: true, Position: 48, Duration: 214, Art: '../wallpapers/waves/thumbnail.jpg' };
+    const media = { Title: 'Olas al atardecer', Artist: 'Opalo', Playing: true, Position: 48, Duration: 214, Art: '../wallpapers/waves/thumbnail.jpg' };
     const sendMedia = () => onHostMessage({ data: { action: 'media', state: { ...media } } });
 
     const notices = [
-        { app: 'Velvet Desktop', title: 'Fondo aplicado', body: 'Olas al atardecer ya está en tu escritorio.', icon: '../logo.png' },
+        { app: 'Opalo', title: 'Fondo aplicado', body: 'Olas al atardecer ya está en tu escritorio.', icon: '../logo.png' },
         { app: 'Calendario', title: 'Revisión del proyecto', body: 'Empieza en 10 minutos.', icon: null },
         { app: 'Mensajes', title: 'Lucía', body: '¿Te paso las fotos del viaje?', icon: null }
     ];

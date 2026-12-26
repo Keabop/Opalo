@@ -626,7 +626,7 @@ body.compact .rec { padding: 5px 8px; }
 body.compact.theme-onlysearch .search { height: 44px; }
 
 /* =========================================================
-   Velvet Desktop launcher: one solid sheet in the palette colour (no glass, no outline), Segoe UI, the coral
+   Opalo launcher: one solid sheet in the palette colour (no glass, no outline), Segoe UI, the coral
    accent on the search caret and the selection; opens with a short lift
    ========================================================= */
 body.theme-desk { --accent: var(--acc); --radius: 18px; }

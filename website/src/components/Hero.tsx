@@ -54,7 +54,7 @@ export function Hero() {
         <div className="lift relative aspect-[16/10] w-full overflow-hidden rounded-[20px] ring-1 ring-line">
           <img
             src="/img/pastel-city.jpg"
-            alt="Escritorio con el fondo Ciudad pastel, dos widgets y la isla dinámica de Velvet Desktop"
+            alt="Escritorio con el fondo Ciudad pastel, dos widgets y la isla dinámica de Opalo"
             className="absolute inset-0 size-full object-cover"
             fetchPriority="high"
           />
@@ -64,7 +64,7 @@ export function Hero() {
             style={{ colorScheme: 'normal' }}
             key={narrow ? 'n' : 'w'}
             src={`/island-demo/index.html#auto=1&pods=${narrow ? '0' : '1'}`}
-            title="Isla dinámica de Velvet Desktop (interactiva)"
+            title="Isla dinámica de Opalo (interactiva)"
             className="absolute inset-x-0 top-0 h-[80%] w-full"
             loading="eager"
           />

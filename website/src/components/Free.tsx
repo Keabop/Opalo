@@ -17,7 +17,7 @@ export function Free() {
         <Reveal>
           <p className="font-display text-[96px] leading-[0.9] font-semibold tracking-[-0.05em] text-accent md:text-[180px]">Gratis.</p>
           <p className="mt-8 max-w-[58ch] text-xl leading-relaxed">
-            Ahora mismo tienes Velvet Desktop completo, sin pagar nada, para que lo pruebes a fondo. Más adelante llegarán planes de pago con extras, y la versión gratuita seguirá estando.
+            Ahora mismo tienes Opalo completo, sin pagar nada, para que lo pruebes a fondo. Más adelante llegarán planes de pago con extras, y la versión gratuita seguirá estando.
           </p>
           <div className="mt-10">
             <DownloadButton />
@@ -42,7 +42,7 @@ export function Free() {
       >
         <img
           src="/img/app-island.png"
-          alt="La app de Velvet Desktop, en la sección Isla dinámica"
+          alt="La app de Opalo, en la sección Isla dinámica"
           loading="lazy"
           className="lift w-full rounded-[20px] ring-1 ring-line"
         />

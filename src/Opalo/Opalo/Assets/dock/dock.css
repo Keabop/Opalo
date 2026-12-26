@@ -335,7 +335,7 @@ body.style-simple-fit .shape { border-radius: 14px; }
 body.style-simple-fit #trayShape { background: none; box-shadow: none; color: rgba(255, 255, 255, 0.95); --text-dim: rgba(255, 255, 255, 0.7); --hover: rgba(255, 255, 255, 0.14); text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8); }
 
 /* ==========================================================================
-   Velvet Desktop dock: rises out of the screen edge with concave shoulders (the island's shape, upside down),
+   Opalo dock: rises out of the screen edge with concave shoulders (the island's shape, upside down),
    solid palette colour, real app icons, a coral bar under running apps that widens for the app in front
    ========================================================================== */
 body.desk { --sh: 12px; }

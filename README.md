@@ -1,12 +1,12 @@
 <p align="center">
-  <img alt="Velvet Desktop" src="resources/VelvetDesktop.png" width="160" />
-  <h1 align="center">Velvet Desktop</h1>
+  <img alt="Opalo" src="resources/Opalo.png" width="160" />
+  <h1 align="center">Opalo</h1>
   <p align="center">Tu escritorio, a tu manera. Fondos animados, widgets, isla dinámica y escritorios completos de cristal para Windows.</p>
-  <p align="center">Creado por <b>Quark Cloud Studios (QCS)</b> · Código abierto bajo <a href="LICENSE">GPL-3.0</a></p>
+  <p align="center">Creado por <b>Keabop</b> · Código abierto bajo <a href="LICENSE">GPL-3.0</a></p>
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img alt="Versión" src="https://img.shields.io/github/v/release/WormSlice/VelvetDesktop?style=flat-square&label=versi%C3%B3n&color=C4553A"></a>
+  <a href="../../releases/latest"><img alt="Versión" src="https://img.shields.io/github/v/release/Keabop/VelvetDesktop?style=flat-square&label=versi%C3%B3n&color=C4553A"></a>
   <a href="LICENSE"><img alt="Licencia GPL-3.0" src="https://img.shields.io/badge/licencia-GPL--3.0-1C1D1F?style=flat-square"></a>
   <img alt="Windows 10 y 11" src="https://img.shields.io/badge/Windows-10%20%7C%2011-1C1D1F?style=flat-square">
 </p>
@@ -23,14 +23,14 @@
 </p>
 
 <p align="center">
-  <img alt="Velvet Desktop: isla dinámica con la música, reloj, calendario, vinilo y clima sobre un fondo del Cervino" src="resources/readme/hero.jpg" width="100%">
+  <img alt="Opalo: isla dinámica con la música, reloj, calendario, vinilo y clima sobre un fondo del Cervino" src="resources/readme/hero.jpg" width="100%">
 </p>
 
 ---
 
 ## Qué es
 
-Velvet Desktop es una aplicación gratuita y de código abierto para personalizar el escritorio de Windows:
+Opalo es una aplicación gratuita y de código abierto para personalizar el escritorio de Windows:
 
 - **Fondos animados**: vídeos, páginas web, imágenes y GIF como fondo de pantalla, también en la pantalla de bloqueo.
 - **Widgets**: relojes, clima, música, sistema y más, con efecto de cristal.
@@ -44,7 +44,7 @@ Todo funciona en tu equipo: sin publicidad, sin telemetría y sin programas de t
 
 Más de 50 diseños que se colocan directamente sobre tu fondo: hora en palabras, calendario, clima, relojes del mundo, frases, música y más.
 
-<img alt="Widgets de Velvet Desktop sobre el lago Maligne: hora en palabras, vinilo, relojes del mundo, frase del día, previsión del tiempo y fecha" src="resources/readme/widgets.jpg" width="100%">
+<img alt="Widgets de Opalo sobre el lago Maligne: hora en palabras, vinilo, relojes del mundo, frase del día, previsión del tiempo y fecha" src="resources/readme/widgets.jpg" width="100%">
 
 Con el tema «Tinta», los widgets se vuelven de tinta negra para fondos claros, como el fondo «Línea» que se incluye con la app:
 
@@ -54,7 +54,7 @@ Con el tema «Tinta», los widgets se vuelven de tinta negra para fondos claros,
 
 Lo que suena, tus avisos y el volumen, siempre a la vista en el borde superior. A sus lados, cuadritos con tu música, tus apps o una foto.
 
-<img alt="La isla dinámica mostrando un aviso de Velvet Desktop sobre la Duna 45" src="resources/readme/island.jpg" width="100%">
+<img alt="La isla dinámica mostrando un aviso de Opalo sobre la Duna 45" src="resources/readme/island.jpg" width="100%">
 
 ### Fondos animados
 
@@ -66,7 +66,7 @@ Vídeos, páginas web y fondos interactivos como este estanque koi, que se inclu
 
 Por ahora solo para **Windows 10 (1903 o posterior) y Windows 11 de 64 bits**. La versión para macOS llegará más adelante.
 
-1. Ve a [Releases](../../releases/latest) y descarga `VelvetDesktop_Setup_<versión>_x64.exe`.
+1. Ve a [Releases](../../releases/latest) y descarga `Opalo_Setup_<versión>_x64.exe`.
 2. Ejecútalo. No necesita permisos de administrador (instala para tu usuario).
 3. Si a tu equipo le falta Microsoft Edge WebView2 Runtime, el instalador lo descarga de Microsoft.
 
@@ -91,42 +91,42 @@ Estructura principal:
 
 | Carpeta | Contenido |
 |--|--|
-| `src/Lively/Lively` | Núcleo (WPF): fondos, isla, Dock, menú de inicio, mods |
-| `src/Lively/Lively.UI.WinUI` | Interfaz (WinUI 3) |
-| `src/Lively/Lively.Player.*` | Reproductores de fondos (WebView2, mpv, WMF…) |
+| `src/Opalo/Opalo` | Núcleo (WPF): fondos, isla, Dock, menú de inicio, mods |
+| `src/Opalo/Opalo.UI.WinUI` | Interfaz (WinUI 3) |
+| `src/Opalo/Opalo.Player.*` | Reproductores de fondos (WebView2, mpv, WMF…) |
 | `src/installer` | Instalador de Windows (Inno Setup) |
 | `website` | Página de presentación |
 
 ## Licencia
 
-Velvet Desktop es software libre bajo la **[Licencia Pública General de GNU, versión 3 (GPL-3.0)](LICENSE)**.
+Opalo es software libre bajo la **[Licencia Pública General de GNU, versión 3 (GPL-3.0)](LICENSE)**.
 
 Puedes usarlo, estudiarlo, modificarlo y compartirlo. Si distribuyes una versión (modificada o no), debes hacerlo también bajo la GPL-3.0, con su código fuente y conservando los avisos de autoría.
 
-El nombre «Velvet Desktop», su logotipo y el nombre «Quark Cloud Studios» no forman parte de la licencia del código: si publicas una versión modificada, usa otro nombre y otro logotipo.
+El nombre «Opalo» y su logotipo identifican a este proyecto y no forman parte de la licencia del código: si publicas una versión modificada, usa otro nombre y otro logotipo.
 
 ## Créditos
 
-Velvet Desktop es una obra derivada de **[Lively Wallpaper](https://github.com/rocksdanister/lively)**, de Dani John (rocksdanister) y sus colaboradores, publicado bajo GPL-3.0. Gracias a todo su equipo por hacerlo de código abierto.
+Opalo es una obra derivada de **[Lively Wallpaper](https://github.com/rocksdanister/lively)**, de Dani John (rocksdanister) y sus colaboradores, publicado bajo GPL-3.0. Gracias a todo su equipo por hacerlo de código abierto.
 
 Incluye además:
 
-- Iconos [MacTahoe](https://github.com/vinceliuice/MacTahoe-icon-theme) de Vince Liuice (GPL-3.0) y fondos MacTahoe (MIT). Ver `src/Lively/Lively/Assets/macos/LICENSES`.
+- Iconos [MacTahoe](https://github.com/vinceliuice/MacTahoe-icon-theme) de Vince Liuice (GPL-3.0) y fondos MacTahoe (MIT). Ver `src/Opalo/Opalo/Assets/macos/LICENSES`.
 - Reproductor de vídeo [mpv](https://mpv.io) (GPL/LGPL).
 - Fotografías de Wikimedia Commons en los fondos incluidos; cada una indica su autor y licencia.
 
 Fotos de las capturas de este README y de `resources/promo` (bajo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.es), sin cambios salvo el recorte y los widgets superpuestos): Cervino, de [Roy Egloff](https://commons.wikimedia.org/wiki/File:CH.VS.Zermatt_Sunnegga_Grindjisee_Matterhorn_9034_16x9-R_16K.jpg); lago Maligne, de [Sergey Pesterev](https://commons.wikimedia.org/wiki/File:Sunrise_at_Maligne_lake.jpg); Duna 45, de [Giles Laurent](https://commons.wikimedia.org/wiki/File:006_Dune_45_in_Sossusvlei_at_sunrise_Photo_by_Giles_Laurent.jpg). Esas imágenes se comparten bajo la misma licencia. Se generan con `tools/render-promo.ps1`.
 
-Velvet Desktop no está afiliado a Lively Wallpaper, Microsoft ni WhatsApp. Windows es una marca de Microsoft Corporation; WhatsApp es una marca de WhatsApp LLC.
+Opalo no está afiliado a Lively Wallpaper, Microsoft ni WhatsApp. Windows es una marca de Microsoft Corporation; WhatsApp es una marca de WhatsApp LLC.
 
 ## Privacidad
 
-Velvet Desktop no recopila datos personales. Consulta [PRIVACY.md](PRIVACY.md).
+Opalo no recopila datos personales. Consulta [PRIVACY.md](PRIVACY.md).
 
 ---
 
 ## English
 
-**Velvet Desktop** by Quark Cloud Studios (QCS) is a free, open-source desktop customization app for Windows 10/11 x64: animated wallpapers, widgets, a dynamic island, full glass desktop layers and mods. Download the installer from [Releases](../../releases/latest). macOS support is planned.
+**Opalo** by Keabop is a free, open-source desktop customization app for Windows 10/11 x64: animated wallpapers, widgets, a dynamic island, full glass desktop layers and mods. Download the installer from [Releases](../../releases/latest). macOS support is planned.
 
 It is a fork of [Lively Wallpaper](https://github.com/rocksdanister/lively) by rocksdanister and contributors, and like it is licensed under **GPL-3.0**.

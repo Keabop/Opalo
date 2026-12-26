@@ -43,7 +43,7 @@ export function Mods() {
               Cambia todo el escritorio de una vez.
             </h3>
             <p className="mt-4 text-lg leading-relaxed text-muted">
-              Las capas de personalización ajustan barra superior, dock, menú y fondo juntos. Elige GlassOS o Velvet Desktop y vuelve atrás cuando quieras.
+              Las capas de personalización ajustan barra superior, dock, menú y fondo juntos. Elige GlassOS o el escritorio de Opalo y vuelve atrás cuando quieras.
             </p>
           </div>
         </div>

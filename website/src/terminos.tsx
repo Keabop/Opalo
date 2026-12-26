@@ -14,7 +14,7 @@ function Terms() {
       <header className="border-b border-line">
         <div className="mx-auto flex h-16 max-w-3xl items-center px-5">
           <a href="/" className="flex items-center gap-2 text-sm text-muted transition-colors hover:text-ink">
-            <ArrowLeft className="size-4" /> Volver a Velvet Desktop
+            <ArrowLeft className="size-4" /> Volver a Opalo
           </a>
         </div>
       </header>

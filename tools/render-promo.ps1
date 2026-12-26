@@ -1,11 +1,11 @@
-# Renders the README and ad images: real Velvet Desktop scenes (a wallpaper from the local library, the app's own
+# Renders the README and ad images: real Opalo scenes (a wallpaper from the local library, the app's own
 # widgets engine and Dynamic Island) with headless Microsoft Edge, then frames the ads (resources\promo\source\ad.html).
 # Needs the bundled wallpapers installed in %LOCALAPPDATA%\Opalo\Library (they ship with the app).
 param([string]$Only = "")
 $ErrorActionPreference = "Stop"
 $root = Split-Path $PSScriptRoot -Parent
 $src = Join-Path $root "resources\promo\source"
-$tmp = Join-Path $env:TEMP "velvet-promo"
+$tmp = Join-Path $env:TEMP "opalo-promo"
 New-Item -ItemType Directory -Force $tmp, "$root\resources\readme", "$root\resources\promo" | Out-Null
 $edge = "${env:ProgramFiles(x86)}\Microsoft\Edge\Application\msedge.exe"
 $lib = "$env:LOCALAPPDATA\Opalo\Library\wallpapers"
@@ -52,7 +52,7 @@ $scenes = @(
        widgets = '[["timewords",110,140,1.15],["vinyl",1450,150,1],["worldclock",1500,520,1],["quote",120,760,1],["dateblock",1250,830,1],["forecast",700,560,1,{"CityName":"Jasper"}]]' },
     @{ n = "island"; w = 1920; h = 1080; wall = Lib "wallpaperly-photo-dune45"; island = $notify; credit = "Foto: Giles Laurent, CC BY-SA 4.0"
        widgets = '[["magazine",130,760,1.2],["calmweather",1620,780,1,{"CityName":"Sossusvlei"}]]'; extra = "&temp=31&sky=Soleado" },
-    @{ n = "koi"; w = 1920; h = 1080; wall = (Url "$tmp\koi-wall.png"); island = $mini; credit = "Fondo animado «Estanque koi», incluido en Velvet Desktop"
+    @{ n = "koi"; w = 1920; h = 1080; wall = (Url "$tmp\koi-wall.png"); island = $mini; credit = "Fondo animado «Estanque koi», incluido en Opalo"
        widgets = '[["papercard",140,160,1.1],["vinyl",1450,820,1]]' },
     # Ads: square and story
     @{ n = "ad-hero"; w = 1080; h = 1080; wall = Lib "wallpaperly-photo-matterhorn"; island = $player; credit = "Foto: Roy Egloff, CC BY-SA 4.0"

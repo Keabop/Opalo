@@ -240,7 +240,7 @@ button.tile:active { filter: brightness(1.25); }
     mask: var(--img) center / contain no-repeat;
 }
 
-/* ---------- Velvet Desktop: solid sheets and tiles in the palette colour, the accent for what is on ---------- */
+/* ---------- Opalo: solid sheets and tiles in the palette colour, the accent for what is on ---------- */
 body.desk { --fg: var(--txt); --fg-dim: var(--sub); --hover: rgba(255, 255, 255, 0.08); --sel: var(--acc); --sep: rgba(255, 255, 255, 0.08); --radius: 16px; font-family: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; }
 body.desk.pal-blanco { --hover: rgba(0, 0, 0, 0.05); --sep: rgba(0, 0, 0, 0.08); }
 body.desk.cc-mode { --radius: 20px; }

@@ -5,8 +5,8 @@ export function Footer() {
         <div className="flex items-center gap-3">
           <img src="/logo.png" alt="" className="size-9" width={36} height={36} />
           <div>
-            <p className="font-display text-lg font-semibold tracking-[-0.02em]">Velvet Desktop</p>
-            <p className="text-sm text-muted">Un producto de Quark Cloud Studios</p>
+            <p className="font-display text-lg font-semibold tracking-[-0.02em]">Opalo</p>
+            <p className="text-sm text-muted">Un proyecto mantenido por Keabop</p>
           </div>
         </div>
         <ul className="flex flex-wrap gap-x-7 gap-y-3 text-sm text-muted">
@@ -20,7 +20,7 @@ export function Footer() {
             <a href="https://github.com/rocksdanister/lively" className="transition-colors hover:text-ink" rel="noopener">Basado en Lively Wallpaper</a>
           </li>
         </ul>
-        <p className="text-sm text-muted">© 2026 Quark Cloud Studios</p>
+        <p className="text-sm text-muted">© 2026 Keabop</p>
       </div>
     </footer>
   )

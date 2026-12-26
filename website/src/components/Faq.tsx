@@ -5,12 +5,12 @@ import { SectionTitle } from './ui'
 
 const faqs = [
   {
-    q: '¿Velvet Desktop es gratis?',
+    q: '¿Opalo es gratis?',
     a: 'Sí. Ahora mismo puedes usar todas sus funciones sin pagar. Más adelante habrá planes de pago con extras, y la versión gratuita seguirá existiendo.',
   },
   {
     q: 'Windows dice que protegió mi PC. ¿Es seguro?',
-    a: 'Velvet Desktop es nuevo y SmartScreen todavía no lo reconoce. Si aparece «Windows protegió tu PC», pulsa «Más información» y luego «Ejecutar de todas formas».',
+    a: 'Opalo es nuevo y SmartScreen todavía no lo reconoce. Si aparece «Windows protegió tu PC», pulsa «Más información» y luego «Ejecutar de todas formas».',
   },
   {
     q: '¿Le quita rendimiento a mis juegos?',
@@ -26,7 +26,7 @@ const faqs = [
   },
   {
     q: '¿Es de código abierto?',
-    a: 'Velvet Desktop está basado en Lively Wallpaper y se distribuye bajo la licencia GPLv3. Puedes pedir su código fuente a QCS.',
+    a: 'Opalo está basado en Lively Wallpaper y se distribuye bajo la licencia GPLv3. Puedes pedir su código fuente a Keabop.',
   },
   {
     q: '¿Cómo lo desinstalo?',

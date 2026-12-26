@@ -3,7 +3,7 @@ import { AnimatePresence, motion, useReducedMotion } from 'motion/react'
 import { useRef, useState } from 'react'
 import { Reveal, SectionTitle } from './ui'
 
-// Velvet Desktop's own animated wallpapers (the same HTML files the app ships).
+// Opalo's own animated wallpapers (the same HTML files the app ships).
 const wallpapers = [
   { id: 'aurora', title: 'Aurora boreal', kind: 'Animado' },
   { id: 'koi-pond', title: 'Estanque koi', kind: 'Interactivo' },
