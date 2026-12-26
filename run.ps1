@@ -5,25 +5,25 @@ param(
 )
 
 $baseDir = if ($PSScriptRoot) { $PSScriptRoot } else { "D:\MyLileWallpaper" }
-$coreExe = Join-Path $baseDir "src\Lively\Lively\bin\x64\Debug\net9.0-windows10.0.18362.0\Lively.exe"
-$uiExe = Join-Path $baseDir "src\Lively\Lively.UI.WinUI\bin\x64\Debug\net9.0-windows10.0.22621.0\Lively.UI.WinUI.exe"
+$coreExe = Join-Path $baseDir "src\Opalo\Opalo\bin\x64\Debug\net9.0-windows10.0.18362.0\Opalo.exe"
+$uiExe = Join-Path $baseDir "src\Opalo\Opalo.UI.WinUI\bin\x64\Debug\net9.0-windows10.0.22621.0\Opalo.UI.WinUI.exe"
 
 # Detener instancias según el modo solicitado
 if ($UiOnly) {
-    Get-Process -Name "Lively.UI.WinUI" -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue
+    Get-Process -Name "Opalo.UI.WinUI" -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue
 } else {
     # Primero la app principal: el Watchdog detecta su cierre y restaura la barra de tareas/area de trabajo.
-    $names = if ($CoreOnly) { @("Lively") } else { @("Lively", "Lively.UI.WinUI", "Opalo*") }
+    $names = if ($CoreOnly) { @("Opalo") } else { @("Opalo", "Opalo.UI.WinUI", "Opalo*") }
     Get-Process -Name $names -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue
-    $watchdog = Get-Process -Name "Lively.Watchdog" -ErrorAction SilentlyContinue
+    $watchdog = Get-Process -Name "Opalo.Watchdog" -ErrorAction SilentlyContinue
     if ($watchdog) { $watchdog | Wait-Process -Timeout 5 -ErrorAction SilentlyContinue }
-    Get-Process -Name "Lively.Watchdog" -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue
+    Get-Process -Name "Opalo.Watchdog" -ErrorAction SilentlyContinue | Stop-Process -Force -ErrorAction SilentlyContinue
 }
 Start-Sleep -Milliseconds 600
 
 $needsBuild = $Build -or (-not (Test-Path $coreExe)) -or (-not (Test-Path $uiExe))
 if (-not $needsBuild) {
-    $latestSrc = Get-ChildItem -Path (Join-Path $baseDir "src\Lively") -Recurse -Include *.cs, *.xaml, *.js, *.css -ErrorAction SilentlyContinue | Sort-Object LastWriteTime -Descending | Select-Object -First 1
+    $latestSrc = Get-ChildItem -Path (Join-Path $baseDir "src\Opalo") -Recurse -Include *.cs, *.xaml, *.js, *.css -ErrorAction SilentlyContinue | Sort-Object LastWriteTime -Descending | Select-Object -First 1
     if ($latestSrc -and $latestSrc.LastWriteTime -gt (Get-Item $coreExe).LastWriteTime) {
         $needsBuild = $true
     }

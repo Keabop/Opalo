@@ -329,11 +329,11 @@ ASALocalRun/
 # MFractors (Xamarin productivity tool) working folder 
 .mfractor/
 
-# Lively binary folders
+# Opalo binary folders
 # Bundle/ is tracked: it holds the default wallpapers (Bundle/wallpapers/0.zip) installed on first run.
-/src/Lively/Lively/Plugins/
-/src/Lively/Lively/Build/
-/src/Lively/Lively.UI.WinUI/Build/
+/src/Opalo/Opalo/Plugins/
+/src/Opalo/Opalo/Build/
+/src/Opalo/Opalo.UI.WinUI/Build/
 plugins_extra/
 *.7z
 third_party/
@@ -352,7 +352,7 @@ src/installer/Output/
 /orig_*
 /original_storelogo.png
 /test_*
-/launch_lively.ps1
+/launch_opalo.ps1
 /build.log
 *.log
 

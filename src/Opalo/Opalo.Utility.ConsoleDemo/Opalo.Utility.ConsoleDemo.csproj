@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Platforms>AnyCPU;x64</Platforms>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Opalo.Grpc.Client\Opalo.Grpc.Client.csproj" />
+    <ProjectReference Include="..\Opalo.Grpc.Common\Opalo.Grpc.Common.csproj" />
+    <ProjectReference Include="..\Opalo.Models\Opalo.Models.csproj" />
+  </ItemGroup>
+
+</Project>

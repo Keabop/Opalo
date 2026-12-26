@@ -1,0 +1,48 @@
+using Opalo.Models;
+using Opalo.Models.Enums;
+using Opalo.Models.Message;
+using System;
+using System.Collections.ObjectModel;
+using System.Threading.Tasks;
+
+namespace Opalo.Core
+{
+    public interface IDesktopCore : IDisposable
+    {
+        IntPtr DesktopWorkerW { get; }
+        IntPtr Progman { get; }
+        /// <summary>
+        /// Running wallpapers.
+        /// </summary>
+        ReadOnlyCollection<IWallpaper> Wallpapers { get; }
+        void CloseAllWallpapers();
+        void CloseWallpaper(LibraryModel wp);
+        void CloseWallpaper(DisplayMonitor display);
+        void CloseWallpaper(WallpaperType type);
+        Task ResetWallpaperAsync();
+        Task RestartWallpaper();
+        Task RestartWallpaper(DisplayMonitor display);
+        void RestoreWallpaper();
+        void SendMessageWallpaper(string info_path, IpcMessage msg);
+        void SendMessageWallpaper(DisplayMonitor display, string info_path, IpcMessage msg);
+        Task SetWallpaperAsync(LibraryModel wallpaper, DisplayMonitor display);
+        Task UpdateLockScreenAsync();
+
+        // Screensaver
+        void StartScreensaverIdleTimer(uint idleTime);
+        void StopScreensaverIdleTimer();
+
+        /// <summary>
+        /// Wallpaper set/removed.
+        /// </summary>
+        public event EventHandler WallpaperChanged;
+        /// <summary>
+        /// Error occured in wallpaper core.
+        /// </summary>
+        public event EventHandler<Exception> WallpaperError;
+        /// <summary>
+        /// Wallpaper core services restarted.
+        /// </summary>
+        public event EventHandler WallpaperReset;
+    }
+}

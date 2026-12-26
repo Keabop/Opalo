@@ -5,7 +5,7 @@ param(
 # Builds the Velvet Desktop installer: self-contained Release publish into src\installer\Stage, then Inno Setup.
 $ErrorActionPreference = "Stop"
 $root = Split-Path $PSScriptRoot -Parent
-$src = Join-Path $root "src\Lively"
+$src = Join-Path $root "src\Opalo"
 $installer = Join-Path $root "src\installer"
 $stage = Join-Path $installer "Stage"
 $dotnet = if (Test-Path "D:\dotnet\dotnet.exe") { "D:\dotnet\dotnet.exe" } else { "dotnet" }
@@ -24,22 +24,22 @@ if (Test-Path $stage) { Remove-Item $stage -Recurse -Force }
 New-Item -ItemType Directory -Path $stage | Out-Null
 
 Step "Publicando Core (self-contained)"
-Run $dotnet @("publish", "$src\Lively\Lively.csproj", "-c", "Release", "-p:Platform=x64", "-r", "win-x64", "--self-contained", "true", "-p:Version=$Version", "-o", $stage)
+Run $dotnet @("publish", "$src\Opalo\Opalo.csproj", "-c", "Release", "-p:Platform=x64", "-r", "win-x64", "--self-contained", "true", "-p:Version=$Version", "-o", $stage)
 
 Step "Publicando UI WinUI (self-contained)"
-Run $dotnet @("publish", "$src\Lively.UI.WinUI\Lively.UI.WinUI.csproj", "-c", "Release", "-p:Platform=x64", "-r", "win-x64", "--self-contained", "true", "-p:PublishProfile=", "-p:Version=$Version", "-o", "$stage\plugins\UI")
+Run $dotnet @("publish", "$src\Opalo.UI.WinUI\Opalo.UI.WinUI.csproj", "-c", "Release", "-p:Platform=x64", "-r", "win-x64", "--self-contained", "true", "-p:PublishProfile=", "-p:Version=$Version", "-o", "$stage\plugins\UI")
 
 Step "Compilando reproductor WebView2, WMF y Watchdog"
-Run $dotnet @("build", "$src\Lively.Player.WebView2\Lively.Player.WebView2.csproj", "-c", "Release", "-p:Platform=x64", "-o", "$stage\plugins\webview2")
-Run $dotnet @("build", "$src\Lively.Player.Wmf\Lively.Player.Wmf.csproj", "-c", "Release", "-o", "$stage\plugins\wmf")
-Copy-Item "$stage\plugins\wmf\Lively.Player.Wmf.exe" "$stage\plugins\wmf\Lively.PlayerWmf.exe" -Force
-Run $dotnet @("build", "$src\Lively.Utility.Watchdog\Lively.Utility.Watchdog.csproj", "-c", "Release", "-o", "$stage\plugins\Watchdog")
-Copy-Item "$stage\plugins\Watchdog\Lively.Utility.Watchdog.exe" "$stage\plugins\Watchdog\Lively.Watchdog.exe" -Force
+Run $dotnet @("build", "$src\Opalo.Player.WebView2\Opalo.Player.WebView2.csproj", "-c", "Release", "-p:Platform=x64", "-o", "$stage\plugins\webview2")
+Run $dotnet @("build", "$src\Opalo.Player.Wmf\Opalo.Player.Wmf.csproj", "-c", "Release", "-o", "$stage\plugins\wmf")
+Copy-Item "$stage\plugins\wmf\Opalo.Player.Wmf.exe" "$stage\plugins\wmf\Opalo.PlayerWmf.exe" -Force
+Run $dotnet @("build", "$src\Opalo.Utility.Watchdog\Opalo.Utility.Watchdog.csproj", "-c", "Release", "-o", "$stage\plugins\Watchdog")
+Copy-Item "$stage\plugins\Watchdog\Opalo.Utility.Watchdog.exe" "$stage\plugins\Watchdog\Opalo.Watchdog.exe" -Force
 
 Step "Copiando mpv y widgets"
 $mpv = Join-Path $root "plugins_extra\mpv"
 if (Test-Path $mpv) { Copy-Item $mpv "$stage\plugins\mpv" -Recurse -Force }
-$widgets = Join-Path $src "Lively\assets\web_widgets"
+$widgets = Join-Path $src "Opalo\assets\web_widgets"
 if (Test-Path $widgets) {
     New-Item -ItemType Directory -Path "$stage\assets\web_widgets" -Force | Out-Null
     Copy-Item "$widgets\*" "$stage\assets\web_widgets" -Recurse -Force

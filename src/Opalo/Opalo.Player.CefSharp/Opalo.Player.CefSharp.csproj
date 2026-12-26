@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net472</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>8.0</LangVersion>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <ApplicationIcon>appicon.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <Platforms>AnyCPU;x64</Platforms>
+    <CefSharpBuildAction>NoAction</CefSharpBuildAction>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Opalo.Common.Services\Opalo.Common.Services.csproj" />
+    <ProjectReference Include="..\Opalo.Common\Opalo.Common.csproj" />
+    <ProjectReference Include="..\Opalo.Models\Opalo.Models.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="CefSharp.WinForms" Version="141.0.110" />
+    <PackageReference Include="CommandLineParser" Version="2.9.1" />
+  </ItemGroup>
+</Project>

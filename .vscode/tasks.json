@@ -23,7 +23,7 @@
             "command": "D:\\dotnet\\dotnet.exe",
             "args": [
                 "build",
-                "${workspaceFolder}/src/Lively/Lively.UI.WinUI/Lively.UI.WinUI.csproj",
+                "${workspaceFolder}/src/Opalo/Opalo.UI.WinUI/Opalo.UI.WinUI.csproj",
                 "-c",
                 "Debug",
                 "-p:Platform=x64"
@@ -37,7 +37,7 @@
             "command": "D:\\dotnet\\dotnet.exe",
             "args": [
                 "build",
-                "${workspaceFolder}/src/Lively/Lively/Lively.csproj",
+                "${workspaceFolder}/src/Opalo/Opalo/Opalo.csproj",
                 "-c",
                 "Debug",
                 "-p:Platform=x64"

@@ -6,7 +6,7 @@ $ErrorActionPreference = "Stop"
 $root = Split-Path $PSScriptRoot -Parent
 $icons = Join-Path $root "third_party\MacTahoe-icon-theme"
 $gtk = Join-Path $root "third_party\MacTahoe-gtk-theme"
-$dest = Join-Path $root "src\Lively\Lively\assets\macos"
+$dest = Join-Path $root "src\Opalo\Opalo\assets\macos"
 
 foreach ($p in $icons, $gtk) {
     if (!(Test-Path $p)) { throw "Falta $p. Clona los repositorios de MacTahoe en third_party\ primero." }

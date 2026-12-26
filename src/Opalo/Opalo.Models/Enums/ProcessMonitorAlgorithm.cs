@@ -1,0 +1,9 @@
+﻿namespace Opalo.Models.Enums;
+
+public enum ProcessMonitorAlgorithm
+{
+    foreground,
+    all,
+    gamemode,
+    grid
+}

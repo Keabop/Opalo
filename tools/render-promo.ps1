@@ -1,6 +1,6 @@
 # Renders the README and ad images: real Velvet Desktop scenes (a wallpaper from the local library, the app's own
 # widgets engine and Dynamic Island) with headless Microsoft Edge, then frames the ads (resources\promo\source\ad.html).
-# Needs the bundled wallpapers installed in %LOCALAPPDATA%\Lively Wallpaper\Library (they ship with the app).
+# Needs the bundled wallpapers installed in %LOCALAPPDATA%\Opalo\Library (they ship with the app).
 param([string]$Only = "")
 $ErrorActionPreference = "Stop"
 $root = Split-Path $PSScriptRoot -Parent
@@ -8,7 +8,7 @@ $src = Join-Path $root "resources\promo\source"
 $tmp = Join-Path $env:TEMP "velvet-promo"
 New-Item -ItemType Directory -Force $tmp, "$root\resources\readme", "$root\resources\promo" | Out-Null
 $edge = "${env:ProgramFiles(x86)}\Microsoft\Edge\Application\msedge.exe"
-$lib = "$env:LOCALAPPDATA\Lively Wallpaper\Library\wallpapers"
+$lib = "$env:LOCALAPPDATA\Opalo\Library\wallpapers"
 function Url($path) { ([uri]$path).AbsoluteUri }
 function Lib($name, $file = "foto.jpg") { Url (Join-Path $lib "$name\$file") }
 
