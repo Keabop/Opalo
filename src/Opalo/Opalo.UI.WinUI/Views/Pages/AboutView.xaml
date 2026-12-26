@@ -31,7 +31,7 @@
                     Width="104"
                     Height="104"
                     HorizontalAlignment="Center"
-                    Source="ms-appx:///Assets/VelvetDesktop.png" />
+                    Source="ms-appx:///Assets/logo-opalo.png" />
                 <TextBlock
                     HorizontalAlignment="Center"
                     FontFamily="Segoe UI Variable Display"

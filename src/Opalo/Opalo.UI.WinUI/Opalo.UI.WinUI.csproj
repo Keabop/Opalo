@@ -185,7 +185,7 @@
     <Content Update="Assets\icon-opalo-48.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
-    <Content Update="Assets\VelvetDesktop.png">
+    <Content Update="Assets\logo-opalo.png">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </Content>
     <Content Update="Assets\Presets\*.jpg">

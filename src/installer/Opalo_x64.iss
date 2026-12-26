@@ -1,14 +1,14 @@
-﻿; Velvet Desktop installer (Inno Setup 6), by QCS. Built by tools\build-installer.ps1, which stages the
+﻿; Opalo installer (Inno Setup 6), by QCS. Built by tools\build-installer.ps1, which stages the
 ; self-contained app in Stage\ first: .NET and the Windows App SDK ship inside the program. On top, this setup
 ; installs what a fresh Windows may lack: the Visual C++ runtime (bundled) and Microsoft Edge WebView2 Runtime
 ; (fetched from Microsoft only when missing; Windows 11 already has it).
 
-#define MyAppName "Velvet Desktop"
+#define MyAppName "Opalo"
 #ifndef MyAppVersion
   #define MyAppVersion "1.0.0"
 #endif
-#define MyAppPublisher "Quark Cloud Studios"
-#define MyAppExeName "Lively.exe"
+#define MyAppPublisher "Keabop"
+#define MyAppExeName "Opalo.exe"
 #define WebView2Url "https://go.microsoft.com/fwlink/p/?LinkId=2124703"
 #define WebView2Key "{F3017226-FE2A-4295-8BDF-00C3A9A7E4C5}"
 
@@ -18,9 +18,9 @@ AppName={#MyAppName}
 AppVersion={#MyAppVersion}
 AppVerName={#MyAppName} {#MyAppVersion}
 AppPublisher={#MyAppPublisher}
-AppCopyright=© 2026 {#MyAppPublisher}
+AppCopyright=© 2026 Quark Cloud Studios
 VersionInfoCompany={#MyAppPublisher}
-VersionInfoCopyright=© 2026 {#MyAppPublisher}
+VersionInfoCopyright=© 2026 Quark Cloud Studios
 VersionInfoProductName={#MyAppName}
 VersionInfoDescription=Instalador de {#MyAppName}
 VersionInfoVersion={#MyAppVersion}
@@ -33,8 +33,8 @@ ArchitecturesInstallIn64BitMode=x64compatible
 PrivilegesRequired=lowest
 PrivilegesRequiredOverridesAllowed=dialog
 OutputDir=Output
-OutputBaseFilename=VelvetDesktop_Setup_{#MyAppVersion}_x64
-SetupIconFile=..\Lively\Lively\appicon.ico
+OutputBaseFilename=Opalo_Setup_{#MyAppVersion}_x64
+SetupIconFile=Icons\opalo.ico
 UninstallDisplayIcon={app}\{#MyAppExeName}
 UninstallDisplayName={#MyAppName}
 LicenseFile=License\Terminos_QCS.rtf
@@ -44,7 +44,7 @@ Compression=lzma2/max
 SolidCompression=yes
 WizardStyle=modern
 ; Setup and uninstall wait while the app is running.
-AppMutex=LIVELY:DESKTOPWALLPAPERSYSTEM
+AppMutex=OPALO:DESKTOPWALLPAPERSYSTEM
 CloseApplications=yes
 MinVersion=10.0.18362
 DisableWelcomePage=no
@@ -54,16 +54,16 @@ Name: "spanish"; MessagesFile: "compiler:Languages\Spanish.isl"
 Name: "english"; MessagesFile: "compiler:Default.isl"
 
 [CustomMessages]
-spanish.StartWithWindows=Iniciar Velvet Desktop con Windows
-english.StartWithWindows=Start Velvet Desktop with Windows
-spanish.DeleteData=¿Quieres borrar también tus fondos, widgets y ajustes de Velvet Desktop?
-english.DeleteData=Do you also want to delete your Velvet Desktop wallpapers, widgets and settings?
+spanish.StartWithWindows=Iniciar Opalo con Windows
+english.StartWithWindows=Start Opalo with Windows
+spanish.DeleteData=¿Quieres borrar también tus fondos, widgets y ajustes de Opalo?
+english.DeleteData=Do you also want to delete your Opalo wallpapers, widgets and settings?
 spanish.WebView2Title=Descargando Microsoft Edge WebView2
 english.WebView2Title=Downloading Microsoft Edge WebView2
-spanish.WebView2Desc=Velvet Desktop lo necesita para sus widgets, la isla dinámica y los fondos web. Se descarga de Microsoft.
-english.WebView2Desc=Velvet Desktop needs it for its widgets, the Dynamic Island and web wallpapers. It comes from Microsoft.
-spanish.WebView2Failed=No se pudo descargar Microsoft Edge WebView2 (¿sin conexión?). Velvet Desktop se instalará igualmente; podrás instalarlo más tarde desde la propia aplicación.
-english.WebView2Failed=Microsoft Edge WebView2 could not be downloaded (offline?). Velvet Desktop will be installed anyway; you can install it later from the app.
+spanish.WebView2Desc=Opalo lo necesita para sus widgets, la isla dinámica y los fondos web. Se descarga de Microsoft.
+english.WebView2Desc=Opalo needs it for its widgets, the Dynamic Island and web wallpapers. It comes from Microsoft.
+spanish.WebView2Failed=No se pudo descargar Microsoft Edge WebView2 (¿sin conexión?). Opalo se instalará igualmente; podrás instalarlo más tarde desde la propia aplicación.
+english.WebView2Failed=Microsoft Edge WebView2 could not be downloaded (offline?). Opalo will be installed anyway; you can install it later from the app.
 spanish.InstallingVC=Instalando Microsoft Visual C++ Redistributable...
 english.InstallingVC=Installing Microsoft Visual C++ Redistributable...
 spanish.InstallingWebView2=Instalando Microsoft Edge WebView2 Runtime...
@@ -76,7 +76,7 @@ Name: "desktopicon"; Description: "{cm:CreateDesktopIcon}"; GroupDescription: "{
 Name: "startup"; Description: "{cm:StartWithWindows}"
 
 [InstallDelete]
-; Left in older installs by a build that copied it: Velvet Desktop does not ship third-party tools.
+; Left in older installs by a build that copied it: Opalo does not ship third-party tools.
 Type: filesandordirs; Name: "{app}\plugins\TranslucentTB"
 ; Left by installs from when the app was called Wallpaperly (same AppId, so this setup upgrades them in place).
 Type: files; Name: "{app}\Terminos_QuarkL_Cloud.txt"
@@ -97,7 +97,7 @@ Name: "{autodesktop}\{#MyAppName}"; Filename: "{app}\{#MyAppExeName}"; Tasks: de
 
 [Registry]
 Root: HKCU; Subkey: "Software\Microsoft\Windows\CurrentVersion\Run"; ValueType: none; ValueName: "Wallpaperly"; Flags: deletevalue
-Root: HKCU; Subkey: "Software\Microsoft\Windows\CurrentVersion\Run"; ValueType: string; ValueName: "Velvet Desktop"; ValueData: """{app}\{#MyAppExeName}"""; Flags: uninsdeletevalue; Tasks: startup
+Root: HKCU; Subkey: "Software\Microsoft\Windows\CurrentVersion\Run"; ValueType: string; ValueName: "Opalo"; ValueData: """{app}\{#MyAppExeName}"""; Flags: uninsdeletevalue; Tasks: startup
 
 [Run]
 Filename: "{app}\{#MyAppExeName}"; Description: "{cm:LaunchProgram,{#MyAppName}}"; Flags: nowait postinstall skipifsilent
@@ -198,7 +198,7 @@ var
 begin
   if CurUninstallStep = usPostUninstall then
   begin
-    dataDir := ExpandConstant('{localappdata}\Lively Wallpaper');
+    dataDir := ExpandConstant('{localappdata}\Opalo');
     if DirExists(dataDir) and (not UninstallSilent) and
        (MsgBox(CustomMessage('DeleteData'), mbConfirmation, MB_YESNO or MB_DEFBUTTON2) = IDYES) then
       DelTree(dataDir, True, True, True);

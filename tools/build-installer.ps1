@@ -2,7 +2,7 @@ param(
     [string]$Version = "1.0.0"
 )
 
-# Builds the Velvet Desktop installer: self-contained Release publish into src\installer\Stage, then Inno Setup.
+# Builds the Opalo installer: self-contained Release publish into src\installer\Stage, then Inno Setup.
 $ErrorActionPreference = "Stop"
 $root = Split-Path $PSScriptRoot -Parent
 $src = Join-Path $root "src\Opalo"
@@ -11,7 +11,7 @@ $stage = Join-Path $installer "Stage"
 $dotnet = if (Test-Path "D:\dotnet\dotnet.exe") { "D:\dotnet\dotnet.exe" } else { "dotnet" }
 $iscc = @("$env:LOCALAPPDATA\Programs\Inno Setup 6\ISCC.exe", "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe", "$env:ProgramFiles\Inno Setup 6\ISCC.exe") |
     Where-Object { Test-Path $_ } | Select-Object -First 1
-if (-not $iscc) { throw "Inno Setup 6 (ISCC.exe) no esta instalado." }
+if (-not $iscc) { throw "Inno Setup 6 (ISCC.exe) no está instalado." }
 
 function Step($msg) { Write-Host "`n>> $msg" -ForegroundColor Yellow }
 function Run($exe, [string[]]$arguments) {
@@ -50,7 +50,7 @@ if (Test-Path "$stage\plugins\TranslucentTB") { Remove-Item "$stage\plugins\Tran
 Get-ChildItem $stage -Recurse -Include *.pdb -File | Remove-Item -Force
 
 Step "Compilando instalador"
-Run $iscc @("/Q", "/DMyAppVersion=$Version", "$installer\VelvetDesktop_x64.iss")
+Run $iscc @("/Q", "/DMyAppVersion=$Version", "$installer\Opalo_x64.iss")
 
-$out = Get-ChildItem "$installer\Output" -Filter "VelvetDesktop_Setup_$($Version)_x64.exe" | Select-Object -First 1
+$out = Get-ChildItem "$installer\Output" -Filter "Opalo_Setup_$($Version)_x64.exe" | Select-Object -First 1
 Write-Host "`n[OK] Instalador: $($out.FullName) ($([Math]::Round($out.Length / 1MB, 1)) MB)" -ForegroundColor Green
