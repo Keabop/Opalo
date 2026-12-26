@@ -22,7 +22,7 @@ canvas { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
 <div id="info"><div id="hint">Pon música en Spotify, YouTube Music u otra app<br>y su carátula girará en el disco.</div><div id="title"></div><div id="artist"></div><div id="album"></div></div>
 <script>
 // A spinning record with the cover of the track playing in Windows as its label, and a ring visualizer around it.
-// Opalo calls opaloCurrentTrack (Arguments: --system-nowplaying true) and livelyAudioListener (Type 2, webaudio).
+// Opalo calls opaloCurrentTrack (Arguments: --system-nowplaying true) and opaloAudioListener (Type 2, webaudio).
 const $ = id => document.getElementById(id);
 const c = $('c'), ctx = c.getContext('2d');
 let W, H, cover = null, audio = new Array(128).fill(0), peak = 1e-3, ring = new Array(90).fill(0), angle = 0, spin = 0, quietFor = 99, accent = [200, 160, 255];
